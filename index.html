@@ -2,14 +2,8 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>עושים חשבון – דו"ח ביצועים</title>
-<!DOCTYPE html>
-<html lang="he" dir="rtl">
-<head>
-<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>עושים חשבון | דשבורד ביצועים</title>
+<title>×¢×•×©×™× ×—×©×‘×•×Ÿ | ×“×©×‘×•×¨×“ ×‘×™×¦×•×¢×™×</title>
 <script>/*!
  * Chart.js v4.4.1
  * https://www.chartjs.org
@@ -119,14 +113,14 @@ body{font-family:'Segoe UI',Arial,sans-serif;background:#f0f2f5;color:#1a1a2e;di
 </script>
 
 <div class="header">
-  <div class="logo">🎙</div>
+  <div class="logo">ðŸŽ™</div>
   <div>
-    <div style="font-size:1.6rem;font-weight:700">עושים חשבון</div>
-    <div style="opacity:.75;font-size:.9rem;margin-top:4px">דו"ח ביצועים – Spreaker + Spotify</div>
+    <div style="font-size:1.6rem;font-weight:700">×¢×•×©×™× ×—×©×‘×•×Ÿ</div>
+    <div style="opacity:.75;font-size:.9rem;margin-top:4px">×“×•"×— ×‘×™×¦×•×¢×™× â€“ Spreaker + Spotify</div>
   </div>
   <div style="margin-right:auto;display:flex;gap:8px;flex-wrap:wrap">
-    <span class="badge">📅 עודכן: <span id="lastUpdate">טוען...</span></span>
-    <span class="badge">🎧 158 פרקים</span>
+    <span class="badge">ðŸ“… ×¢×•×“×›×Ÿ: <span id="lastUpdate">×˜×•×¢×Ÿ...</span></span>
+    <span class="badge">ðŸŽ§ 158 ×¤×¨×§×™×</span>
   </div>
 </div>
 
@@ -134,78 +128,78 @@ body{font-family:'Segoe UI',Arial,sans-serif;background:#f0f2f5;color:#1a1a2e;di
 
   <!-- Progress -->
   <div class="progress-box" id="progressBox">
-    <div style="font-weight:700;margin-bottom:4px">טוען נתוני הורדות מ-Spreaker...</div>
+    <div style="font-weight:700;margin-bottom:4px">×˜×•×¢×Ÿ × ×ª×•× ×™ ×”×•×¨×“×•×ª ×ž-Spreaker...</div>
     <div class="progress-bar-outer"><div class="progress-bar-inner" id="progressBar" style="width:0%"></div></div>
-    <div class="progress-text" id="progressText">0 / 158 פרקים</div>
+    <div class="progress-text" id="progressText">0 / 158 ×¤×¨×§×™×</div>
   </div>
 
   <!-- KPI Row -->
-  <div class="section-divider">📊 סיכום כולל</div>
+  <div class="section-divider">ðŸ“Š ×¡×™×›×•× ×›×•×œ×œ</div>
   <div class="kpi-grid">
     <div class="kpi spreaker">
-      <div class="kpi-label">סה"כ הורדות</div>
-      <div class="kpi-val" id="totalDownloads">–</div>
-      <div class="kpi-sub">Spreaker • כל הזמנים</div>
+      <div class="kpi-label">×¡×”"×› ×”×•×¨×“×•×ª</div>
+      <div class="kpi-val" id="totalDownloads">â€“</div>
+      <div class="kpi-sub">Spreaker â€¢ ×›×œ ×”×–×ž× ×™×</div>
     </div>
     <div class="kpi spreaker">
-      <div class="kpi-label">ממוצע לפרק</div>
-      <div class="kpi-val" id="avgDownloads">–</div>
+      <div class="kpi-label">×ž×ž×•×¦×¢ ×œ×¤×¨×§</div>
+      <div class="kpi-val" id="avgDownloads">â€“</div>
       <div class="kpi-sub">Spreaker</div>
     </div>
     <div class="kpi spreaker">
-      <div class="kpi-label">פרק שיא</div>
-      <div class="kpi-val" id="peakDownloads">–</div>
-      <div class="kpi-sub" id="peakTitle">–</div>
+      <div class="kpi-label">×¤×¨×§ ×©×™×</div>
+      <div class="kpi-val" id="peakDownloads">â€“</div>
+      <div class="kpi-sub" id="peakTitle">â€“</div>
     </div>
     <div class="kpi spotify">
-      <div class="kpi-label">עוקבים Spotify</div>
+      <div class="kpi-label">×¢×•×§×‘×™× Spotify</div>
       <div class="kpi-val">15,111</div>
-      <div class="kpi-sub">+119 ב-30 יום אחרון</div>
+      <div class="kpi-sub">+119 ×‘-30 ×™×•× ××—×¨×•×Ÿ</div>
     </div>
     <div class="kpi spotify">
-      <div class="kpi-label">מאזינים ייחודיים</div>
+      <div class="kpi-label">×ž××–×™× ×™× ×™×™×—×•×“×™×™×</div>
       <div class="kpi-val">542K</div>
-      <div class="kpi-sub">כל הזמנים • 9,681 ב-30י</div>
+      <div class="kpi-sub">×›×œ ×”×–×ž× ×™× â€¢ 9,681 ×‘-30×™</div>
     </div>
     <div class="kpi spotify">
-      <div class="kpi-label">סטרימינג (30י)</div>
+      <div class="kpi-label">×¡×˜×¨×™×ž×™× ×’ (30×™)</div>
       <div class="kpi-val">15,853</div>
-      <div class="kpi-sub">20,585 התחלות</div>
+      <div class="kpi-sub">20,585 ×”×ª×—×œ×•×ª</div>
     </div>
     <div class="kpi spotify">
-      <div class="kpi-label">שעות האזנה</div>
+      <div class="kpi-label">×©×¢×•×ª ×”××–× ×”</div>
       <div class="kpi-val">5,093</div>
-      <div class="kpi-sub">30 ימים אחרונים</div>
+      <div class="kpi-sub">30 ×™×ž×™× ××—×¨×•× ×™×</div>
     </div>
   </div>
 
   <!-- Spreaker Charts -->
-  <div class="section-divider">📥 Spreaker – הורדות</div>
+  <div class="section-divider">ðŸ“¥ Spreaker â€“ ×”×•×¨×“×•×ª</div>
   <div class="section" style="margin-bottom:22px">
-    <div class="section-title"><span class="icon">📊</span> הורדות לפי פרק (20 הפרקים האחרונים)</div>
+    <div class="section-title"><span class="icon">ðŸ“Š</span> ×”×•×¨×“×•×ª ×œ×¤×™ ×¤×¨×§ (20 ×”×¤×¨×§×™× ×”××—×¨×•× ×™×)</div>
     <div class="chart-wrap"><canvas id="barChart"></canvas></div>
   </div>
   <div class="section" style="margin-bottom:22px">
-    <div class="section-title"><span class="icon">📈</span> מגמת הורדות לאורך זמן</div>
+    <div class="section-title"><span class="icon">ðŸ“ˆ</span> ×ž×’×ž×ª ×”×•×¨×“×•×ª ×œ××•×¨×š ×–×ž×Ÿ</div>
     <div class="chart-wrap"><canvas id="trendChart"></canvas></div>
   </div>
 
   <!-- Spotify Section -->
-  <div class="section-divider">🟢 Spotify Analytics</div>
+  <div class="section-divider">ðŸŸ¢ Spotify Analytics</div>
 
   <!-- Follower Growth -->
   <div class="section" style="margin-bottom:22px">
-    <div class="section-title"><span class="icon">📈</span> צמיחת עוקבים ב-Spotify</div>
+    <div class="section-title"><span class="icon">ðŸ“ˆ</span> ×¦×ž×™×—×ª ×¢×•×§×‘×™× ×‘-Spotify</div>
     <div class="chart-wrap"><canvas id="followerChart"></canvas></div>
   </div>
 
   <!-- RETENTION SECTION -->
   <div class="section" style="margin-bottom:22px">
-    <div class="section-title"><span class="icon">📉</span> שיעור נטישה לפי רבעון – פרקים אחרונים</div>
+    <div class="section-title"><span class="icon">ðŸ“‰</span> ×©×™×¢×•×¨ × ×˜×™×©×” ×œ×¤×™ ×¨×‘×¢×•×Ÿ â€“ ×¤×¨×§×™× ××—×¨×•× ×™×</div>
     <div class="ret-grid">
       <div class="ret-card">
-    <div class="ret-title" title="ניידות כלכלית חברתית ופערים עדתיים בישראל">ניידות כלכלית חברתית ופערים עדתיים </div>
-    <div class="ret-date">2026-04-12 • ממוצע: 52m 46s</div>
+    <div class="ret-title" title="× ×™×™×“×•×ª ×›×œ×›×œ×™×ª ×—×‘×¨×ª×™×ª ×•×¤×¢×¨×™× ×¢×“×ª×™×™× ×‘×™×©×¨××œ">× ×™×™×“×•×ª ×›×œ×›×œ×™×ª ×—×‘×¨×ª×™×ª ×•×¤×¢×¨×™× ×¢×“×ª×™×™× </div>
+    <div class="ret-date">2026-04-12 â€¢ ×ž×ž×•×¦×¢: 52m 46s</div>
     <div class="ret-bars">
       
         <div class="ret-bar-row">
@@ -229,10 +223,10 @@ body{font-family:'Segoe UI',Arial,sans-serif;background:#f0f2f5;color:#1a1a2e;di
           <span class="ret-bar-val">55%</span>
         </div>
     </div>
-    <div class="ret-insight">שיעור השלמה: <strong style="color:#f0a500">55%</strong></div>
+    <div class="ret-insight">×©×™×¢×•×¨ ×”×©×œ×ž×”: <strong style="color:#f0a500">55%</strong></div>
   </div><div class="ret-card">
-    <div class="ret-title" title="אי שוויון בהכנסה">אי שוויון בהכנסה</div>
-    <div class="ret-date">2026-03-29 • ממוצע: 55m 20s</div>
+    <div class="ret-title" title="××™ ×©×•×•×™×•×Ÿ ×‘×”×›× ×¡×”">××™ ×©×•×•×™×•×Ÿ ×‘×”×›× ×¡×”</div>
+    <div class="ret-date">2026-03-29 â€¢ ×ž×ž×•×¦×¢: 55m 20s</div>
     <div class="ret-bars">
       
         <div class="ret-bar-row">
@@ -256,10 +250,10 @@ body{font-family:'Segoe UI',Arial,sans-serif;background:#f0f2f5;color:#1a1a2e;di
           <span class="ret-bar-val">45%</span>
         </div>
     </div>
-    <div class="ret-insight">שיעור השלמה: <strong style="color:#f0a500">45%</strong></div>
+    <div class="ret-insight">×©×™×¢×•×¨ ×”×©×œ×ž×”: <strong style="color:#f0a500">45%</strong></div>
   </div><div class="ret-card">
-    <div class="ret-title" title="תיווך פיננסי - המחקר הכלכלי">תיווך פיננסי - המחקר הכלכלי</div>
-    <div class="ret-date">2026-03-08 • ממוצע: 45m 41s</div>
+    <div class="ret-title" title="×ª×™×•×•×š ×¤×™× × ×¡×™ - ×”×ž×—×§×¨ ×”×›×œ×›×œ×™">×ª×™×•×•×š ×¤×™× × ×¡×™ - ×”×ž×—×§×¨ ×”×›×œ×›×œ×™</div>
+    <div class="ret-date">2026-03-08 â€¢ ×ž×ž×•×¦×¢: 45m 41s</div>
     <div class="ret-bars">
       
         <div class="ret-bar-row">
@@ -283,236 +277,236 @@ body{font-family:'Segoe UI',Arial,sans-serif;background:#f0f2f5;color:#1a1a2e;di
           <span class="ret-bar-val">47%</span>
         </div>
     </div>
-    <div class="ret-insight">שיעור השלמה: <strong style="color:#f0a500">47%</strong></div>
+    <div class="ret-insight">×©×™×¢×•×¨ ×”×©×œ×ž×”: <strong style="color:#f0a500">47%</strong></div>
   </div>
     </div>
     <div class="ret-note">
-      �ha=i,this.drawBackground(ght:1es="ret-bar-round  <div class="ret-date">2026-03-08 • ממוצע: 45m 41s</div>
-    <div class="ret-bars">   �:ound  <di"section�זass=� 
-   �52m �    �ret-bים • 9,68�>
-     �  <d-bar�bים �>
+      ðha=i,this.drawBackground(ght:1es="ret-bar-round  <div class="ret-date">2026-03-08 â€¢ ×ž×ž×•×¦×¢: 45m 41s</div>
+    <div class="ret-bars">   :ound  <di"section•×–ass=¦ 
+   Ÿ52m ž    žret-b×™× â€¢ 9,68©>
+     ™  <d-bar”b×™× âŸ>
     
-   �52�bים •�
-   �rs"0י<�n --�. Q1=4">6 �ret titl, Q2=h1{f Q3=0">,e:1.6=ה"כ�ם.</div>
+   Ÿ52”b×™× â€¢•
+    rs"0×™<”n --•. Q1=4">6 žret titl, Q2=h1{f Q3=0">,e:1.6=×”"×›•×.</div>
 ote">
-      �ha=i,thiass="ret-bar-div clas49round  <din cl</div>
+      ðha=i,thiass="ret-bar-div clas49round  <din cl</div>
 Q1ass="ret-bar-div clas74round  <din cl</div>
 Q3ass="ret-bar-div clas      v clasiv>
   <div class="section" stDemographicttom:22px">
-    <divheight: לפי רבעון – פרקים אחרונים</divים עדתיים ב�ם</div>
+    <divheight: ×œ×¤×™ ×¨×‘×¢×•×Ÿ â€“ ×¤×¨×§×™× ××—×¨×•× ×™×</div×™× ×¢×“×ª×™×™× ×‘××</div>
     <div class="ret-grid">
-��    <div �="ret�tit  <d�title"  </�    et�t��</div>
-    class="progress:10px 0;overflow:h"ar-outer"><div margin-top:4px">�lign:left}
-.country-row{disp; &middodemo-bar-outer{fle�מנ</�  ret-bar-outer"><div class=";color:#l" style="wid"><div class=";colo6b2d">4Maleעור השלמה"><div class=";coloret-bar-val">47%</span>t-weight:700;iv>
+‘¥    <div “="ret’tit  <d”title"  </“    et’t™ª</div>
+    class="progress:10px 0;overflow:h"ar-outer"><div margin-top:4px">×lign:left}
+.country-row{disp; &middodemo-bar-outer{fle–×ž× </“  ret-bar-outer"><div class=";color:#l" style="wid"><div class=";colo6b2d">4Male×¢×•×¨ ×”×©×œ×ž×”"><div class=";coloret-bar-val">47%</span>t-weight:700;iv>
         <div8.4class="ret-bar-row">
-  8.4c">שיעור השלמה"><div class=";colospan>
-8.4c">שי השלמה:תיווך פינ;color:#l" style="wid"><div class=";colo6b2d">4Femaleעור השלמה"><div class=";coloret-bar-val">47%</span>t-weight:700;iv>
-        <di11class="ret-bar4A90E2>471c">שיעור השלמה"><div class=";colospan>71c">שי השלמה:תיווך פינ;color:#l" style="wid"><div class=";colo6b2d">4Niv>binaryעור השלמה"><div class=";coloret-bar-val">47%</span>t-weight:700;iv>
-        <di4. class="ret-barF5A623bar.6c">שיעור השלמה"><div class=";colospan>r.6c">שי השלמה:תיווך פינ;color:#l" style="wid"><div class=";colo6b2d">4Nit specifiedעור השלמה"><div class=";coloret-bar-val">47%</span>t-weight:700;iv>
+  8.4c">×©×™×¢×•×¨ ×”×©×œ×ž×”"><div class=";colospan>
+8.4c">×©×™ ×”×©×œ×ž×”:×ª×™×•×•×š ×¤×™× ;color:#l" style="wid"><div class=";colo6b2d">4Female×¢×•×¨ ×”×©×œ×ž×”"><div class=";coloret-bar-val">47%</span>t-weight:700;iv>
+        <di11class="ret-bar4A90E2>471c">×©×™×¢×•×¨ ×”×©×œ×ž×”"><div class=";colospan>71c">×©×™ ×”×©×œ×ž×”:×ª×™×•×•×š ×¤×™× ;color:#l" style="wid"><div class=";colo6b2d">4Niv>binary×¢×•×¨ ×”×©×œ×ž×”"><div class=";coloret-bar-val">47%</span>t-weight:700;iv>
+        <di4. class="ret-barF5A623bar.6c">×©×™×¢×•×¨ ×”×©×œ×ž×”"><div class=";colospan>r.6c">×©×™ ×”×©×œ×ž×”:×ª×™×•×•×š ×¤×™× ;color:#l" style="wid"><div class=";colo6b2d">4Nit specified×¢×•×¨ ×”×©×œ×ž×”"><div class=";coloret-bar-val">47%</span>t-weight:700;iv>
         <di class="ret-bar9B9B9Bn>
-c">שיעור השלמה"><div class=";colospan>6c">שי השלמה:תי�
-למה:תי�
-למה:t-bar-outer"><div margin-top:4px">�lign:left}
-.country-row{disp; &middodemo-bar-outer{fle�מ�t��</div>
+c">×©×™×¢×•×¨ ×”×©×œ×ž×”"><div class=";colospan>6c">×©×™ ×”×©×œ×ž×”:×ª×™×
+×œ×ž×”:×ª×™×
+×œ×ž×”:t-bar-outer"><div margin-top:4px">×lign:left}
+.country-row{disp; &middodemo-bar-outer{fle–×ž’t™ª</div>
     clav class="section" style=-sm"margin-bottomage    <div class="section-tng></div>
   </div>
     </div>
-    <divם</divים עדתיים ב�ם</div>
+    <div×</div×™× ×¢×“×ª×™×™× ×‘××</div>
     <div class="ret-grid">
-��s></div>
-  �rs"0�,68�t���ret�tit  <section-tng><    clav class="sectioground:#f0l" style="width:47>Israeldiv></div>
+Œs></div>
+  ™rs"0×,68’t™ªret’tit  <section-tng><    clav class="sectioground:#f0l" style="width:47>Israeldiv></div>
           <span clar{display:fal">47%</span>r{display:flex;aadding:13px;font-si -->
-  <div class="למה: <strong sty;overflow:h">95.          <div class="ret-bar-outer"><div claoground:#f0l" style="width:47>United St
+  <div class="×œ×ž×”: <strong sty;overflow:h">95.          <div class="ret-bar-outer"><div claoground:#f0l" style="width:47>United St
   sdiv></div>
           <span clar{display:fal">47%</span>r{display:flex;aadding:13px;font.8867924528301887i -->
-  <div class="למה: <strong sty;overflow:h">t.8         <div class="ret-bar-outer"><div claoground:#f0l" style="width:47>Indiadiv></div>
+  <div class="×œ×ž×”: <strong sty;overflow:h">t.8         <div class="ret-bar-outer"><div claoground:#f0l" style="width:47>Indiadiv></div>
           <span clar{display:fal">47%</span>r{display:flex;aadding:13px;fon0.6289308176t-s629i -->
-  <div class="למה: <strong sty;overflow:h">0.6         <div class="ret-bar-outer"><div claoground:#f0l" style="width:47>Germanydiv></div>
+  <div class="×œ×ž×”: <strong sty;overflow:h">0.6         <div class="ret-bar-outer"><div claoground:#f0l" style="width:47>Germanydiv></div>
           <span clar{display:fal">47%</span>r{display:flex;aadding:13px;fon0.5241090146750523i -->
-  <div class="למה: <strong sty;overflow:h">0.5         <div class="ret-bar-outer"><div claoground:#f0l" style="width:47>United Kingdomdiv></div>
+  <div class="×œ×ž×”: <strong sty;overflow:h">0.5         <div class="ret-bar-outer"><div claoground:#f0l" style="width:47>United Kingdomdiv></div>
           <span clar{display:fal">47%</span>r{display:flex;aadding:13px;fon0.31446540880503143i -->
-  <div class="למה: <strong sty;overflow:h">0.3         <div class="ret-bar-outer"><div claoground:#f0l" style="width:47>Swedendiv></div>
+  <div class="×œ×ž×”: <strong sty;overflow:h">0.3         <div class="ret-bar-outer"><div claoground:#f0l" style="width:47>Swedendiv></div>
           <span clar{display:fal">47%</span>r{display:flex;aadding:13px;fon0.20ow"36058y-r20o8i -->
-  <div class="למה: <strong sty;overflow:h">0.2         <div class="ret-bar-outer"><div claoground:#f0l" style="width:47>Canadadiv></div>
+  <div class="×œ×ž×”: <strong sty;overflow:h">0.2         <div class="ret-bar-outer"><div claoground:#f0l" style="width:47>Canadadiv></div>
           <span clar{display:fal">47%</span>r{display:flex;aadding:13px;fon0.20ow"36058y-r20o8i -->
-  <div class="למה: <strong sty;overflow:h">0.2         <div class="ret-bar-outer"><div claoground:#f0l" style="width:47>Au v aliadiv></div>
+  <div class="×œ×ž×”: <strong sty;overflow:h">0.2         <div class="ret-bar-outer"><div claoground:#f0l" style="width:47>Au v aliadiv></div>
           <span clar{display:fal">47%</span>r{display:flex;aadding:13px;fon0.20ow"36058y-r20o8i -->
-  <div class="למה: <strong sty;overflow:h">0.2         <div class="ret-bar-outer"><div claoground:#f0l" style="width:47>Netherlandsdiv></div>
+  <div class="×œ×ž×”: <strong sty;overflow:h">0.2         <div class="ret-bar-outer"><div claoground:#f0l" style="width:47>Netherlandsdiv></div>
           <span clar{display:fal">47%</span>r{display:flex;aadding:13px;fon0.20ow"36058y-r20o8i -->
-  <div class="למה: <strong sty;overflow:h">0.2         <div class="ret-bar-outer"><div claoground:#f0l" style="width:47>Spaindiv></div>
+  <div class="×œ×ž×”: <strong sty;overflow:h">0.2         <div class="ret-bar-outer"><div claoground:#f0l" style="width:47>Spaindiv></div>
           <span clar{display:fal">47%</span>r{display:flex;aadding:13px;fon0.10482180293501049i -->
-  <div class="למה: <strong sty;overflow:h">0.100">47%</strong></div>
+  <div class="×œ×ž×”: <strong sty;overflow:h">0.100">47%</strong></div>
   </div>
     <rowth -->
-  <div class=Re2px" Episodespan> שיעור נטישה לפי רבעון – פרקים אחרונים</div>
+  <div class=Re2px" Episodespan> ×©×™×¢×•×¨ × ×˜×™×©×” ×œ×¤×™ ×¨×‘×¢×•×Ÿ â€“ ×¤×¨×§×™× ××—×¨×•× ×™×</div>
     <div class="ret-grid">
-��s></div>10e" title="ניידות כ�title"p:wrap">
+Žµs></div>10e" title="× ×™×™×“×•×ª ×›×title"p:wrap">
    ECTION -->
-  <div class <div st492; &#-xן...קים �0;fontss="ret:700;fonים עד�ttElem<tr</strong></th> </div>
-th>/th> �י�bars�>
+  <div class <div st492; &#-x×Ÿ...×§×™× ×0;fontss="ret:700;fon×™× ×¢×“×ttElem<tr</strong></th> </div>
+th>/th> ª×™×barsš>
 th>/strong></th> 
-      <div cth>/th> ת</div>
-    </ cth>/th> -bים • 9,>
+      <div cth>/th> ×ª</div>
+    </ cth>/th> -b×™× â€¢ 9,>
 th>/strong></th> 
  a=i,thi cth>/th>Q1 cth>/th>Q3>
 th>/strong>
 tr>>
-thElemerong></tt.stylrong></trlass="למה:tddiv class="ret
-.bar-ce חברתית ופערים עדתיים </div>
-    <div class="ret-date">2026-04-12 � [� Spreaker + Spotify<]� ממוצע: 52m 46s</div>
+thElemerong></tt.stylrong></trlass="×œ×ž×”:tddiv class="ret
+.bar-ce ×—×‘×¨×ª×™×ª ×•×¤×¢×¨×™× ×¢×“×ª×™×™× </div>
+    <div class="ret-date">2026-04-12 â€ [“ Spreaker + Spotify<]¢ ×ž×ž×•×¦×¢: 52m 46s</div>
     <div class="ret-bars">
       
-     026-04-12 �gress -->tdlass="למה:td;&#1497;&#1501; &middoom:10px}
-.demo-lab        <spa->tdlass="למה:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
+     026-04-12 â€gress -->tdlass="×œ×ž×”:td;&#1497;&#1501; &middoom:10px}
+.demo-lab        <spa->tdlass="×œ×ž×”:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
         <divsi -->
   <div cliv class="retnum"m4,800gress -->
-  <ditdlass="למה:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
+  <ditdlass="×œ×ž×”:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
         <di54i -->
   <div cliv class="retnum"m3,682gress -->
-  <ditdlass="למה:tdl"v class="retnum"m2,335gress -->tdlass="למה:tdl"v clarogress-bar-outer"><divn_ok') =row">
-  500">47%<->tdlass="למה:tdl"v clarogress-bar-outer"><divn_ok') =row">
-  500">47%<->tdlass="למה:tdl"v clarogress-bar-outer"><divn_ok') ret-insi       <di->tdlass="למ>
-tr>>trlass="למה:tddiv class="ret
-.bar-ce חברת�lass="ret-bars">
+  <ditdlass="×œ×ž×”:tdl"v class="retnum"m2,335gress -->tdlass="×œ×ž×”:tdl"v clarogress-bar-outer"><divn_ok') =row">
+  500">47%<->tdlass="×œ×ž×”:tdl"v clarogress-bar-outer"><divn_ok') =row">
+  500">47%<->tdlass="×œ×ž×”:tdl"v clarogress-bar-outer"><divn_ok') ret-insi       <di->tdlass="×œ×ž>
+tr>>trlass="×œ×ž×”:tddiv class="ret
+.bar-ce ×—×‘×¨×ª×lass="ret-bars">
       
-      [� Spreaker + Spotify<]� �lass="ret-bars">
+      [“ Spreaker + Spotify<]¢ ×lass="ret-bars">
       
-       ess -->tdlass="למה:td;&#1497;&#1501; &middoom:10px}
-.demo-lab        <spa->tdlass="למה:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
+       ess -->tdlass="×œ×ž×”:td;&#1497;&#1501; &middoom:10px}
+.demo-lab        <spa->tdlass="×œ×ž×”:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
         <div2i -->
   <div cliv class="retnum"m4,941gress -->
-  <ditdlass="למה:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
+  <ditdlass="×œ×ž×”:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
         <di57i -->
   <div cliv class="retnum"m3,934gress -->
-  <ditdlass="למה:tdl"v class="retnum"m2,2400">47%<->tdlass="למה:tdl"v clarogress-bar-outer"><divn_ok') =row">
- 8000">47%<->tdlass="למה:tdl"v clarogress-bar-outer"><divn_ok') =row">
-  900">47%<->tdlass="למה:tdl"v clarogress-bar-outer"><divn_ok') ret-insi 6     <di->tdlass="למ>
-tr>>trlass="למה:tddiv class="ret
-.bar-ce חברת�1s</div>
+  <ditdlass="×œ×ž×”:tdl"v class="retnum"m2,2400">47%<->tdlass="×œ×ž×”:tdl"v clarogress-bar-outer"><divn_ok') =row">
+ 8000">47%<->tdlass="×œ×ž×”:tdl"v clarogress-bar-outer"><divn_ok') =row">
+  900">47%<->tdlass="×œ×ž×”:tdl"v clarogress-bar-outer"><divn_ok') ret-insi 6     <di->tdlass="×œ×ž>
+tr>>trlass="×œ×ž×”:tddiv class="ret
+.bar-ce ×—×‘×¨×ª×1s</div>
     <div class="ret-bars">
       
-      [� Spreaker + Spotify<]� �1s</div>
+      [“ Spreaker + Spotify<]¢ ×1s</div>
     <div class="ret-bars">
       
-       ess -->tdlass="למה:td;&#1497;&#1501; &middoom:10px}
-.demo-lab        <s08ditdlass="למה:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
+       ess -->tdlass="×œ×ž×”:td;&#1497;&#1501; &middoom:10px}
+.demo-lab        <s08ditdlass="×œ×ž×”:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
         <di63i -->
   <div cliv class="retnum"m4,297gress -->
-  <ditdlass="למה:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
+  <ditdlass="×œ×ž×”:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
         <di45i -->
   <div cliv class="retnum"m3,079gress -->
-  <ditdlass="למה:tdl"v class="retnum"m2,0690">47%<->tdlass="למה:tdl"v clarogress-bar-outer"><divn_ok') =row">
-  200">47%<->tdlass="למה:tdl"v clarogress-bar-outer"><divn_ok') =row">
- 6900">47%<->tdlass="למה:tdl"v clarogress-bar-outer"><divn_ok') ret-insi59     <di->tdlass="למ>
-tr>>trlass="למה:tddiv class="ret
-.bar-ce חברתי  <dי<�,
-   �t���<�,
- �: lass=�: 5[� Spreaker + Spotify<]� י  <dי<�,
-   �t���<�,
- �: lass=�:   ess -->tdlass="למה:td;&#1497;&#1501; &middoom:10px}
-.demo-lab        2-15->tdlass="למה:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
+  <ditdlass="×œ×ž×”:tdl"v class="retnum"m2,0690">47%<->tdlass="×œ×ž×”:tdl"v clarogress-bar-outer"><divn_ok') =row">
+  200">47%<->tdlass="×œ×ž×”:tdl"v clarogress-bar-outer"><divn_ok') =row">
+ 6900">47%<->tdlass="×œ×ž×”:tdl"v clarogress-bar-outer"><divn_ok') ret-insi59     <di->tdlass="×œ×ž>
+tr>>trlass="×œ×ž×”:tddiv class="ret
+.bar-ce ×—×‘×¨×ª×™  <d×™<”,
+   ’t™ª¨<”,
+ ¢: lass=¢: 5[“ Spreaker + Spotify<]¢ ×™  <d×™<”,
+   ’t™ª¨<”,
+ ¢: lass=¢:   ess -->tdlass="×œ×ž×”:td;&#1497;&#1501; &middoom:10px}
+.demo-lab        2-15->tdlass="×œ×ž×”:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
         <div4i -->
   <div cliv class="retnum"mts -9gress -->
-  <ditdlass="למה:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
+  <ditdlass="×œ×ž×”:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
         <di59i -->
   <div cliv class="retnum"m4,050gress -->
-  <ditdlass="למה:tdl"v class="retnum"m2,2570">47%<->tdlass="למה:tdl"v clarogress-bar-outer"><divn_ok') =row">
-  900">47%<->tdlass="למה:tdl"v clarogressn_ok') d1d5db  <div >47%<->tdlass="למה:tdl"v clarogressn_ok') d1d5db  <div >47%<->tdlass="למ>
-tr>>trlass="למה:tddiv class="ret
-.bar-ce חברתהss="r<d�t a=i>
-  �tle="נק�</�� 9,68��la4-12 �  [� Spreaker + Spotify<]� הss="r<d�t a=i>
-  �tle="נק�</�� 9,68��la4-12 �   ess -->tdlass="למה:td;&#1497;&#1501; &middoom:10px}
-.demo-lab        1-25->tdlass="למה:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
+  <ditdlass="×œ×ž×”:tdl"v class="retnum"m2,2570">47%<->tdlass="×œ×ž×”:tdl"v clarogress-bar-outer"><divn_ok') =row">
+  900">47%<->tdlass="×œ×ž×”:tdl"v clarogressn_ok') d1d5db  <div >47%<->tdlass="×œ×ž×”:tdl"v clarogressn_ok') d1d5db  <div >47%<->tdlass="×œ×ž>
+tr>>trlass="×œ×ž×”:tddiv class="ret
+.bar-ce ×—×‘×¨×ª×”ss="r<d”t a=i>
+  ¡tle="× ×§ª</€¢ 9,68•×la4-12 â  [“ Spreaker + Spotify<]¢ ×”ss="r<d”t a=i>
+  ¡tle="× ×§ª</€¢ 9,68•×la4-12 â   ess -->tdlass="×œ×ž×”:td;&#1497;&#1501; &middoom:10px}
+.demo-lab        1-25->tdlass="×œ×ž×”:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
         <di80i -->
   <div cliv class="retnum"mts497gress -->
-  <ditdlass="למה:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
+  <ditdlass="×œ×ž×”:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
         <di61i -->
   <div cliv class="retnum"m4,213gress -->
-  <ditdlass="למה:tdl"v class="retnum"m2,443gress -->tdlass="למה:tdl"v clarogress-bar-outer"><divn_ok') =row">
-  500">47%<->tdlass="למה:tdl"v clarogressn_ok') d1d5db  <div >47%<->tdlass="למה:tdl"v clarogressn_ok') d1d5db  <div >47%<->tdlass="למ>
-tr>>trlass="למה:tddiv class="ret
-.bar-ce חברתאotify�ret-b<d�t �ret-b�   <d�d�t 
-   �reake�iv clas[� Spreaker + Spotify<]� �latify�ret-b<d�t �ret-b�   <d�d�t 
-   �reake�iv cla  ess -->tdlass="למה:td;&#1497;&#1501; &middoom:10px}
-.demo-lab        1-04->tdlass="למה:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
+  <ditdlass="×œ×ž×”:tdl"v class="retnum"m2,443gress -->tdlass="×œ×ž×”:tdl"v clarogress-bar-outer"><divn_ok') =row">
+  500">47%<->tdlass="×œ×ž×”:tdl"v clarogressn_ok') d1d5db  <div >47%<->tdlass="×œ×ž×”:tdl"v clarogressn_ok') d1d5db  <div >47%<->tdlass="×œ×ž>
+tr>>trlass="×œ×ž×”:tddiv class="ret
+.bar-ce ×—×‘×¨×ª×otifyœret-b<d”t •ret-b”   <d›d”t 
+   ¢reake™iv clas[“ Spreaker + Spotify<]¢ ×latifyœret-b<d”t •ret-b”   <d›d”t 
+   ¢reake™iv cla  ess -->tdlass="×œ×ž×”:td;&#1497;&#1501; &middoom:10px}
+.demo-lab        1-04->tdlass="×œ×ž×”:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
         <di84i -->
   <div cliv class="retnum"mts757gress -->
-  <ditdlass="למה:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
+  <ditdlass="×œ×ž×”:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
         <di65i -->
   <div cliv class="retnum"m4,486gress -->
-  <ditdlass="למה:tdl"v class="retnum"m2,485gress -->tdlass="למה:tdl"v clarogress-bar-outer"><divn_ok') =row">
-  800">47%<->tdlass="למה:tdl"v clarogressn_ok') d1d5db  <div >47%<->tdlass="למה:tdl"v clarogressn_ok') d1d5db  <div >47%<->tdlass="למ>
-tr>>trlass="למה:tddiv class="ret
-.bar-ce חברתאoret-b�ret-b�� 9,681 ��</div iv>
+  <ditdlass="×œ×ž×”:tdl"v class="retnum"m2,485gress -->tdlass="×œ×ž×”:tdl"v clarogress-bar-outer"><divn_ok') =row">
+  800">47%<->tdlass="×œ×ž×”:tdl"v clarogressn_ok') d1d5db  <div >47%<->tdlass="×œ×ž×”:tdl"v clarogressn_ok') d1d5db  <div >47%<->tdlass="×œ×ž>
+tr>>trlass="×œ×ž×”:tddiv class="ret
+.bar-ce ×—×‘×¨×ª×oret-b™ret-b¨¢ 9,681 ª</div iv>
 
-lass/di�d�t 
- �a4-1 </div4-12 � [� Spreaker + Spotify<]� אoret-b�ret-b�� 9,681 ��</div iv>
+lass/dižd”t 
+ §a4-1 </div4-12 â€ [“ Spreaker + Spotify<]¢ ×oret-b™ret-b¨¢ 9,681 ª</div iv>
 
-lass/di�d�t 
- �a4-1 </div4-12 �  ess -->tdlass="למה:td;&#1497;&#1501; &middoom:10px}
-.demo-lab     5-12-14->tdlass="למה:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
+lass/dižd”t 
+ §a4-1 </div4-12 â€  ess -->tdlass="×œ×ž×”:td;&#1497;&#1501; &middoom:10px}
+.demo-lab     5-12-14->tdlass="×œ×ž×”:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
         <di75i -->
   <div cliv class="retnum"mts160gress -->
-  <ditdlass="למה:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
+  <ditdlass="×œ×ž×”:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
         <di56i -->
   <div cliv class="retnum"m3,849gress -->
-  <ditdlass="למה:tdl"v class="retnum"m2,443gress -->tdlass="למה:tdl"v clarogress-bar-outer"><divn_ok') =row">
-  500">47%<->tdlass="למה:tdl"v clarogressn_ok') d1d5db  <div >47%<->tdlass="למה:tdl"v clarogressn_ok') d1d5db  <div >47%<->tdlass="למ>
-tr>>trlass="למה:tddiv class="ret
-.bar-ce חברתמ
-la�-1 <� <divfy Sec�י: מ
-la�<� t-b�ret�-1 <�i�d�t �+ Spoti�9,6[� Spreaker + Spotify<]� מ
-la�-1 <� <divfy Sec�י: מ
-la�<� t-b�ret�-1 <�i�d�t �+ Spoti�9,  ess -->tdlass="למה:td;&#1497;&#1501; &middoom:10px}
-.demo-lab     5-11-23->tdlass="למה:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
+  <ditdlass="×œ×ž×”:tdl"v class="retnum"m2,443gress -->tdlass="×œ×ž×”:tdl"v clarogress-bar-outer"><divn_ok') =row">
+  500">47%<->tdlass="×œ×ž×”:tdl"v clarogressn_ok') d1d5db  <div >47%<->tdlass="×œ×ž×”:tdl"v clarogressn_ok') d1d5db  <div >47%<->tdlass="×œ×ž>
+tr>>trlass="×œ×ž×”:tddiv class="ret
+.bar-ce ×—×‘×¨×ª×ž
+la—-1 <‘ <divfy Secž×™: ×ž
+la•<‘ t-b™retª-1 <žižd”t ©+ Spotiª9,6[“ Spreaker + Spotify<]¢ ×ž
+la—-1 <‘ <divfy Secž×™: ×ž
+la•<‘ t-b™retª-1 <žižd”t ©+ Spotiª9,  ess -->tdlass="×œ×ž×”:td;&#1497;&#1501; &middoom:10px}
+.demo-lab     5-11-23->tdlass="×œ×ž×”:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
         <di86i -->
   <div cliv class="retnum"mts913gress -->
-  <ditdlass="למה:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
+  <ditdlass="×œ×ž×”:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
         <di66i -->
   <div cliv class="retnum"m4,509gress -->
-  <ditdlass="למה:tdl"v class="retnum"m2,801gress -->tdlass="למה:tdl"v clarogress-bar-outer"><divn_ok') =row">
-  600">47%<->tdlass="למה:tdl"v clarogressn_ok') d1d5db  <div >47%<->tdlass="למה:tdl"v clarogressn_ok') d1d5db  <div >47%<->tdlass="למ>
-tr>>trlass="למה:tddiv class="ret
-.bar-ce חברתמ
-�
-la�<� y Sec�ard">�     [� Spreaker + Spotify<]� מ
-�
-la�<� y Sec�ard">�      ess -->tdlass="למה:td;&#1497;&#1501; &middoom:10px}
-.demo-lab     5-11-30ditdlass="למה:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
+  <ditdlass="×œ×ž×”:tdl"v class="retnum"m2,801gress -->tdlass="×œ×ž×”:tdl"v clarogress-bar-outer"><divn_ok') =row">
+  600">47%<->tdlass="×œ×ž×”:tdl"v clarogressn_ok') d1d5db  <div >47%<->tdlass="×œ×ž×”:tdl"v clarogressn_ok') d1d5db  <div >47%<->tdlass="×œ×ž>
+tr>>trlass="×œ×ž×”:tddiv class="ret
+.bar-ce ×—×‘×¨×ª×ž
+™
+la•<™ y Sec¤ard">ž     [“ Spreaker + Spotify<]¢ ×ž
+™
+la•<™ y Sec¤ard">ž      ess -->tdlass="×œ×ž×”:td;&#1497;&#1501; &middoom:10px}
+.demo-lab     5-11-30ditdlass="×œ×ž×”:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
         <di93i -->
   <div cliv class="retnum"m6,414gress -->
-  <ditdlass="למה:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
+  <ditdlass="×œ×ž×”:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
         <div2i -->
   <div cliv class="retnum"m4,954gress -->
-  <ditdlass="למה:tdl"v class="retnum"m2,990gress -->tdlass="למה:tdl"v clarogress-bar-outer"><divn_ok') =row">
-  500">47%<->tdlass="למה:tdl"v clarogressn_ok') d1d5db  <div >47%<->tdlass="למה:tdl"v clarogressn_ok') d1d5db  <div >47%<->tdlass="למ>
-tr>>trlass="למה:tddiv class="ret
-.bar-ce חברת�1s�/�� 9��ה""ret</div>�'s="ret�s="sec   
-    �t 
- iv4-12 • 9��ב2 �div>
-</� �   [� Spreaker + Spotify<]� �1s�/�� 9��ה""ret</div>�'s="ret�s="sec   
-    �t 
- iv4-12 • 9��ב2 �div>
-</� �    ess -->tdlass="למה:td;&#1497;&#1501; &middoom:10px}
-.demo-lab     5-11-0a->tdlass="למה:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
+  <ditdlass="×œ×ž×”:tdl"v class="retnum"m2,990gress -->tdlass="×œ×ž×”:tdl"v clarogress-bar-outer"><divn_ok') =row">
+  500">47%<->tdlass="×œ×ž×”:tdl"v clarogressn_ok') d1d5db  <div >47%<->tdlass="×œ×ž×”:tdl"v clarogressn_ok') d1d5db  <div >47%<->tdlass="×œ×ž>
+tr>>trlass="×œ×ž×”:tddiv class="ret
+.bar-ce ×—×‘×¨×ª×1s›/€¢ 9ª¡×”""ret</div>¥'s="rets="sec   
+    ”t 
+ iv4-12 â€¢ 9ª¡×‘2 âdiv>
+</“ œ   [“ Spreaker + Spotify<]¢ ×1s›/€¢ 9ª¡×”""ret</div>¥'s="rets="sec   
+    ”t 
+ iv4-12 â€¢ 9ª¡×‘2 âdiv>
+</“ œ    ess -->tdlass="×œ×ž×”:td;&#1497;&#1501; &middoom:10px}
+.demo-lab     5-11-0a->tdlass="×œ×ž×”:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
         <dit-si -->
   <div cliv class="retnum"m6,875gress -->
-  <ditdlass="למה:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
+  <ditdlass="×œ×ž×”:tdl">47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;a spiv>
         <div8i -->
   <div cliv class="retnum"mts337gress -->
-  <ditdlass="למה:tdl"v class="retnum"m3,707gress -->tdlass="למה:tdl"v clarogress-bar-outer"><divn_ok') =row">
-  800">47%<->tdlass="למה:tdl"v clarogressn_ok') d1d5db  <div >47%<->tdlass="למה:tdl"v clarogressn_ok') d1d5db  <div >47%<->tdlass="למ>
+  <ditdlass="×œ×ž×”:tdl"v class="retnum"m3,707gress -->tdlass="×œ×ž×”:tdl"v clarogress-bar-outer"><divn_ok') =row">
+  800">47%<->tdlass="×œ×ž×”:tdl"v clarogressn_ok') d1d5db  <div >47%<->tdlass="×œ×ž×”:tdl"v clarogressn_ok') d1d5db  <div >47%<->tdlass="×œ×ž>
 tr>/strong>
 tt.stylrong>
 t;fondiv>
   <div class="section" style="margFu;a T;fontom:22px">
-    <div class="section-titl� t</� � �e" title="נמvfy S�<span class="/span> מגמת הורדות �ים אחרונים</div>
+    <div class="section-titl‹ t</‘ œ ªe" title="× ×žvfy S”<span class="/span> ×ž×’×ž×ª ×”×•×¨×“×•×ª §×™× ××—×¨×•× ×™×</div>
     <div class="ret-grid">
- �s></div>
-טר <div<div class="s<div cl� כל הזמנים</dclass <div st492; &#-xן...nter;;justify0min-width:10-yן...קים �0;fontss="ret:700;fon�ottomrankT;fonים עד�ttElem<tr</th># cth>/th> </div>
-th>/th> �י�bars�>
+ ‹s></div>
+×˜×¨ <div<div class="s<div cl¢ ×›×œ ×”×–×ž× ×™×</dclass <div st492; &#-x×Ÿ...nter;;justify0min-width:10-y×Ÿ...×§×™× ×0;fontss="ret:700;fon×ottomrankT;fon×™× ×¢×“×ttElem<tr</th># cth>/th> </div>
+th>/th> ª×™×barsš>
 th>/th> 
- כל הזמth>/
+ ×›×œ ×”×–×žth>/
 tr>>
 thElemerong></tt.stottomrankB.st"m<tr</td n_o</di="4iv>
      in-bottom:12px"></-weight:700;car-label{min->
@@ -522,260 +516,260 @@ tr>>
 tt.stylrong>
 t;fondiv>
   <div class="section
-    <div stlay:grid;g אחר>
+    <div stlay:grid;g ××—×¨>
 </div>
 
 <div class="main"2  <div >47%< |n class=": id="progreer + S
-     | ECTION : מ
-�ד y S��bars�      | -card">
-  : 3e" title="ניידות כלכליt-weight::700">עull,poALL_EPISODES = [tio{sid:71268438ks:{_s:�ית ופערים עדתיים </div>
-    <div class="ret-date">2026-04-12 � [� Spreaker + Spotify<]�,ain":"      <spa",ep: <d},tio{sid:70969271ks:{_s:��lass="ret-bars">
+     | ECTION : ×ž
+“×“ y S¤×barsœ      | -card">
+  : 3e" title="× ×™×™×“×•×ª ×›×œ×›×œ×™t-weight::700">×¢ull,poALL_EPISODES = [tio{sid:71268438ks:{_s:ª×™×ª ×•×¤×¢×¨×™× ×¢×“×ª×™×™× </div>
+    <div class="ret-date">2026-04-12 â€ [“ Spreaker + Spotify<]¢,ain":"      <spa",ep: <d},tio{sid:70969271ks:{_s:ª×lass="ret-bars">
       
-      [� Spreaker + Spotify<]�,ain":"      3-30",ep: <7},tio{sid:70443406ks:{_s:��1s</div>
+      [“ Spreaker + Spotify<]¢,ain":"      3-30",ep: <7},tio{sid:70443406ks:{_s:ª×1s</div>
     <div class="ret-bars">
       
-      [� Spreaker + Spotify<]�,ain":"      3-15",ep: <6},tio{sid:70421376ks:{_s:�י  <dי<�,
-   �t���<�,
- �: lass=�: 5[� Spreaker + Spotify<]�,ain":"      3-04",ep: <5},tio{sid:70066135ks:{_s:�הss="r<d�t a=i>
-  �tle="נק�</�� 9,68��la4-12 �  [� Spreaker + Spotify<]�,ain":"      2-16",ep: <4},tio{sid:69736108ks:{_s:��latify�ret-b<d�t �ret-b�   <d�d�t 
-   �reake�iv clas[� Spreaker + Spotify<]�,ain":"      2-0a",ep: <3},tio{sid:694y0m94ks:{_s:��laset-b�ret-b�� 9,681 ��</div iv>
+      [“ Spreaker + Spotify<]¢,ain":"      3-15",ep: <6},tio{sid:70421376ks:{_s:ª×™  <d×™<”,
+   ’t™ª¨<”,
+ ¢: lass=¢: 5[“ Spreaker + Spotify<]¢,ain":"      3-04",ep: <5},tio{sid:70066135ks:{_s:ª×”ss="r<d”t a=i>
+  ¡tle="× ×§ª</€¢ 9,68•×la4-12 â  [“ Spreaker + Spotify<]¢,ain":"      2-16",ep: <4},tio{sid:69736108ks:{_s:ª×latifyœret-b<d”t •ret-b”   <d›d”t 
+   ¢reake™iv clas[“ Spreaker + Spotify<]¢,ain":"      2-0a",ep: <3},tio{sid:694y0m94ks:{_s:ª×laset-b™ret-b¨¢ 9,681 ª</div iv>
 
-lass/di�d�t 
- d="progreer +�-12 � ם?s[� Spreaker + Spotify<]�,ain":"      1-18",ep: <2},tio{sid:69296498ks:{_s:�מ
-la�-1 <� <divfy Sec�י: מ
-la�<� t-b�ret�-1 <�i�+ Spoti�9,6[� Spreaker + Spotify<]�,ain":"      1-04",ep: <1},tio{sid:68944750ks:{_s:�מ
-�
-la�<� y Sec�ard">�     [� Spreaker + Spotify<]�,ain":"   5-12-09",ep: <0},tio{sid:68637307ks:{_s:��1s�/�� 9��ה""ret</div>�'s="ret�s="sec   
-    �t 
- iv4-12 • 9��ב2 �div>
-�i�+�i�+�i�? [� Spreaker + Spotify<]�,ain":"   5-11-23",ep: 49},tio{sid:68430065ks:{_s:�הs��lati�>
-  � rs"> �52�b
- a=�=i,th�: 5[� Spreaker + Spotify<]�,ain":"   5-11-0a",ep: 48},tio{sid:68201778ks:{_s:��  �tl�ים </divs="ret�s="s� �t  S��4-12�? [� Spreaker + Spotify<]�,ain":"   5-10-1a",ep: 47},tio{sid:67764615ks:{_s:�הseake� �t 
- �� • 9 5[� Spreaker + Spotify<]�,ain":"   5-09-21",ep: 46},tio{sid:67579130ks:{_s:�הsea<div  <!-�e�iv cl�s="ri,thiasדותr + S�Spoti="ני�et�-�v �=� <?5[� Spreaker + Spotify<]�,ain":"   5-09-01",ep: 45},tio{sid:67370568ks:{_s:�מ
-la�-�v ��רייs� �iv<div� ת</ • 5[� Spreaker + Spotify<]�,ain":"   5-08-18",ep: 44},tio{sid:67237505ks:{_s:�מ
-<div�d�t �tle="tify�s="rlaset-b�+�-12�t-b<d�>
-�i�+�e">
- lass="r�t 
-   �   �t�i�? [� Spreaker + Spotify<]�,ain":"   5-08-03",ep: 43},tio{sid:670 <695ks:{_s:�זייs</di�!  �ha=�� S� 
-  <!�    <div�aset-[� Spreaker + Spotify<]�,ain":"   5-07-20",ep: 42},tio{sid:66818200ks:{_s:��s="r<d�iv>
+lass/dižd”t 
+ d="progreer +ž-12 â ×?s[“ Spreaker + Spotify<]¢,ain":"      1-18",ep: <2},tio{sid:69296498ks:{_s:ª×ž
+la—-1 <‘ <divfy Secž×™: ×ž
+la•<‘ t-b™retª-1 <ži©+ Spotiª9,6[“ Spreaker + Spotify<]¢,ain":"      1-04",ep: <1},tio{sid:68944750ks:{_s:ª×ž
+™
+la•<™ y Sec¤ard">ž     [“ Spreaker + Spotify<]¢,ain":"   5-12-09",ep: <0},tio{sid:68637307ks:{_s:ª×1s›/€¢ 9ª¡×”""ret</div>¥'s="rets="sec   
+    ”t 
+ iv4-12 â€¢ 9ª¡×‘2 âdiv>
+ži©+’i©+’iª? [“ Spreaker + Spotify<]¢,ain":"   5-11-23",ep: 49},tio{sid:68430065ks:{_s:ª×”sž×lati§>
+  œ rs"> Ÿ52”b
+ a=ª=i,th¢: 5[“ Spreaker + Spotify<]¢,ain":"   5-11-0a",ep: 48},tio{sid:68201778ks:{_s:ª×  ¡tl™×™× </divs="rets="s– ”t  S¤×4-12™? [“ Spreaker + Spotify<]¢,ain":"   5-10-1a",ep: 47},tio{sid:67764615ks:{_s:ª×”seake˜ ”t 
+ ¡ â€¢ 9 5[“ Spreaker + Spotify<]¢,ain":"   5-09-21",ep: 46},tio{sid:67579130ks:{_s:ª×”sea<div  <!-že™iv cls="ri,thias×“×•×ªr + S•Spoti="× ×™×etª-•v “= <?5[“ Spreaker + Spotify<]¢,ain":"   5-09-01",ep: 45},tio{sid:67370568ks:{_s:ª×ž
+la¢-•v ©˜×¨×™×™s– iv<divœ ×ª</ â€¢ 5[“ Spreaker + Spotify<]¢,ain":"   5-08-18",ep: 44},tio{sid:67237505ks:{_s:ª×ž
+<div›d”t ‘tle="tify¥s="rlaset-bª+ž-12™t-b<d>
+ži©+¤e">
+ lass="rœt 
+       ’t•iª? [“ Spreaker + Spotify<]¢,ain":"   5-08-03",ep: 43},tio{sid:670 <695ks:{_s:ª×–×™×™s</diª!  ðha=§“ S” 
+  <!‘    <div aset-[“ Spreaker + Spotify<]¢,ain":"   5-07-20",ep: 42},tio{sid:66818200ks:{_s:ª×s="r<d™iv>
 
- la�<</divs</�י�et�s/di�sדו��et�s/�ית ו�-[� Spreaker + Spotify<]�,ain":"   5-07-06",ep: 41},tio{sid:66626390ks:{_s:��  �-1 <�i�+�i�+�i� + S
-   �i� +�progree� </�ake� �t[� Spreaker + Spotify<]�,ain":"   5-06-2a",ep: 40},tio{sid:66446879ks:{_s:�מ
-<"s� �t �
-    � t-bar�-1 <�i�" tit�?t[� Spreaker + Spotify<]�,ain":"   5-06-08",ep: 39},tio{sid:66265527ks:{_s:�הs S�S�'� 9,681 �b�� 9,68�ret-bar�v class="r�• 9�t[� Spreaker + Spotify<]�,ain":"   5-05-25",ep: 38},tio{sid:66000582ks:{_s:��s=�rs"0רv  <!-�e�iv cl�: �lati�>
+ la•<</divs</ž×™×etªs/di–s×“×•™×etªs/§×™×ª ×•Ÿ-[“ Spreaker + Spotify<]¢,ain":"   5-07-06",ep: 41},tio{sid:66626390ks:{_s:ª×  ™-1 <ži©+’i©+’iª + S
+   ‘iª +progree </¡ake˜ ”t[“ Spreaker + Spotify<]¢,ain":"   5-06-2a",ep: 40},tio{sid:66446879ks:{_s:ª×ž
+<"s– ”t ‘
+    œ t-bar™-1 <ži•" tit–?t[“ Spreaker + Spotify<]¢,ain":"   5-06-08",ep: 39},tio{sid:66265527ks:{_s:ª×”s S•Sª'¢ 9,681 •b¨¢ 9,68•ret-bar™v class="r•â€¢ 9t[“ Spreaker + Spotify<]¢,ain":"   5-05-25",ep: 38},tio{sid:66000582ks:{_s:ª×s=™rs"0×¨v  <!-že™iv cl: ×lati˜>
 
-  <�"כ הת +�pr >
+  <"×› ×”×ª +pr >
 
-las�div>
-�ידות? [� Spreaker + Spotify<]�,ain":"   5-05-11",ep: 37},tio{sid:65705348ks:{_s:�ד81 �b�2026-04-12 �: t-bar� �b�20���
-   <!--�? [� Spreaker + Spotify<]�,ain":"   5-04-27",ep: 36},tio{sid:65576629ks:{_s:�מ
-<"s�-12 �פ � Sprea�?! [� Spreaker + Spotify<]�,ain":"   5-04-15",ep: 35},tio{sid:65393643ks:{_s:�ר a=�=��יים </div>���="ret-brogr�" t�• 9�tהs S�reaker [� Spreaker + Spotify<]�,ain":"   5-04-07",ep: 34},tio{sid:65038394ks:{_s:�נc�ar="ret� � �v ��רי� t�• 9�=�rs"�t 
- "r�•�� 9 5[� Spreaker + Spotify<]�,ain":"   5-03-23",ep: 33},tio{sid:64731858ks:{_s:�י ��</div iv>
+lasâdiv>
+ª×™×“×•×ª? [“ Spreaker + Spotify<]¢,ain":"   5-05-11",ep: 37},tio{sid:65705348ks:{_s:ª×“81 •b¨2026-04-12 â€: t-bar¡ •b¨20¢•
+   <!--”? [“ Spreaker + Spotify<]¢,ain":"   5-04-27",ep: 36},tio{sid:65576629ks:{_s:ª×ž
+<"s˜-12 âž×¤ “ Sprea”?! [“ Spreaker + Spotify<]¢,ain":"   5-04-15",ep: 35},tio{sid:65393643ks:{_s:ª×¨ a=ª=•ª×™×™× </div>•ª×="ret-brogr•" t•â€¢ 9t×”s S“reaker [“ Spreaker + Spotify<]¢,ain":"   5-04-07",ep: 34},tio{sid:65038394ks:{_s:ª× c¤ar="ret“ œ §v ©˜×¨×™× t•â€¢ 9˜=™rs"”t 
+ "r•â€¢ž¢ 9 5[“ Spreaker + Spotify<]¢,ain":"   5-03-23",ep: 33},tio{sid:64731858ks:{_s:ª×™ ª</div iv>
 
-lass/di�d�>
+lass/diždœ>
 
-th�: 5
-la�-1 [� Spreaker + Spotify<]�,ain":"   5-03-0a",ep: 32},tio{sid:64518088ks:{_s:�הs� �t  S�"ret-bro-bar : c   
-    � 6-04-12 � oti�d�>
+th¢: 5
+la—-1 [“ Spreaker + Spotify<]¢,ain":"   5-03-0a",ep: 32},tio{sid:64518088ks:{_s:ª×”s› ”t  Sª"ret-bro-bar : c   
+    ª 6-04-12 â€ otiždœ>
 
-th�t[� Spreaker + Spotify<]�,ain":"   5-02-23",ep: 31},tio{sid:6428 332ks:{_s:�מ
-�
-�� 9�="ret-b<div�d�v ��s=� 
- �t  S�"r��ba�-card">�-�? [� Spreaker + Spotify<]�,ain":"   5-02-10",ep: 30},tio{sid:63926254ks:{_s:�הs�"ניפa4-1 </d� --�-1 </d� �ת ו�? [� Spreaker + Spotify<]�,ain":"   5-01-27",ep: 29},tio{sid:6359 400ks:{_s:�הs�"כ החs="r�t 
- �� 9�=�s�"כ�-"s� �ב ד81 �� 9�=�2�? [� Spreaker + Spotify<]�,ain":"   5- 1-1a",ep: 28},tio{sid:63500340ks:{_s:�נc�r�t 
- �
-l "0רvdiv>�aker +�y�ret�aker [� Spreaker + Spotify<]�,ain":"   <spa-2a",ep: 27},tio{sid:63327576ks:{_s:��i,thiasד 
-    �class="r��eaker +�
-�
-la�<�te">2026�ogress�ד8�? [� Spreaker + Spotify<]�,ain":"   <spa-15",ep: 26},tio{sid:63091 <6ks:{_s:�הs�"נ�-04s="ret� + S�S�a4-�v ��רד�ם</div�ר a=�? [� Spreaker + Spotify<]�,ain":"   <spa-01",ep: 25},tio{sid:6277 302ks:{_s:��s=�r�=�s�"כ�-"s�ha=�� S� 
-� a=�=i,th� +�pr >�s</�י �e" t�s</�י �-�? [� Spreaker + Spotify<]�,ain":"   4-11-17",ep: 24},tio{sid:62594414ks:{_s:�שי ���/div>
-  "r�•�s="r�"0רv  <�<�i�+ S�aker [� Spreaker + Spotify<]�,ain":"   <sp1-03",ep: 23},tio{sid:62427143ks:{_s:��   
-    �t 
-   �   �t�i�י �e-681 ב�Sec�י">2026�i�>
- [� Spreaker + Spotify<]�,ain":"   <sp0-20",ep: 22},tio{sid:62175924ks:{_s:�מ
-<d� �   
-    �t 
-   �   �t�i�י �? [� Spreaker + Spotify<]�,ain":"   <sp0-06",ep: 21},tio{sid:62062768ks:{_s:�מ
-�=� < �  �-1progress0רv�ב � tit�� 5[� Spreaker + Spotify<]�,ain":"   4-09-2a",ep: 20},tio{sid:6 2376t-ks:{_s:��  �-1progree�i�,>
-�יבs0רv�
- �: l�ogr�"�5[� Spreaker + Spotify<]�,ain":"   4-09-08",ep: 19},tio{sid:61067883ks:{_s:��  �r<d�iv>
+th”t[“ Spreaker + Spotify<]¢,ain":"   5-02-23",ep: 31},tio{sid:6428 332ks:{_s:ª×ž
+™
+€¢ 9™="ret-b<div›dŸv ©˜s=¦ 
+ œt  Sª"r™×ba’-card"> -”? [“ Spreaker + Spotify<]¢,ain":"   5-02-10",ep: 30},tio{sid:63926254ks:{_s:ª×”s"× ×™×¤a4-1 </d¢ --•-1 </d¢ ™×ª ×•? [“ Spreaker + Spotify<]¢,ain":"   5-01-27",ep: 29},tio{sid:6359 400ks:{_s:ª×”s•"×› ×”×—s="rœt 
+ ‘¢ 9˜=§s•"×›Ÿ-"s– ”×‘ ×“81 ’¢ 9˜=œ2™? [“ Spreaker + Spotify<]¢,ain":"   5- 1-1a",ep: 28},tio{sid:63500340ks:{_s:ª× c˜rœt 
+ ž
+l "0×¨vdiv>—aker +›yœretaker [“ Spreaker + Spotify<]¢,ain":"   <spa-2a",ep: 27},tio{sid:63327576ks:{_s:ª×i,thias×“ 
+     class="r•âeaker + 
+™
+la•<™te">2026‘ogress×“8? [“ Spreaker + Spotify<]¢,ain":"   <spa-15",ep: 26},tio{sid:63091 <6ks:{_s:ª×”s"× ×-04s="ret§ + S•S¤a4-™v ©˜×¨×“™×</div‘×¨ a=ª? [“ Spreaker + Spotify<]¢,ain":"   <spa-01",ep: 25},tio{sid:6277 302ks:{_s:ª×s=™r˜=§s•"×›Ÿ-"sðha=§“ S” 
+ž a=ª=i,thª +pr >ªs</ž×™ ªe" t™s</ž×™ “-”? [“ Spreaker + Spotify<]¢,ain":"   4-11-17",ep: 24},tio{sid:62594414ks:{_s:ª×©×™ ª•/div>
+  "r•â€¢”s="rª"0×¨v  <”<ži©+ S§aker [“ Spreaker + Spotify<]¢,ain":"   <sp1-03",ep: 23},tio{sid:62427143ks:{_s:ª×   
+    ”t 
+       ’t•iª×™ ªe-681 ×‘©Secž×™">2026©i˜>
+ [“ Spreaker + Spotify<]¢,ain":"   <sp0-20",ep: 22},tio{sid:62175924ks:{_s:ª×ž
+<d™ ×   
+    ”t 
+       ’t•iª×™ ª? [“ Spreaker + Spotify<]¢,ain":"   <sp0-06",ep: 21},tio{sid:62062768ks:{_s:ª×ž
+“= < ×  ™-1progress0×¨v›×‘ × tit˜¢ 5[“ Spreaker + Spotify<]¢,ain":"   4-09-2a",ep: 20},tio{sid:6 2376t-ks:{_s:ª×  ™-1progree•iª,>
+ª×™×‘s0×¨v”
+ ¢: l›ogr•"Ÿ5[“ Spreaker + Spotify<]¢,ain":"   4-09-08",ep: 19},tio{sid:61067883ks:{_s:ª×  œr<d™iv>
 
- �r�" t�• 9�">2026��ותr [� Spreaker + Spotify<]�,ain":"   4-08-25",ep: 18},tio{sid:60922899ks:{_s:��  � <�<�i�
-las�,68�r  � <�<�div� �h�: 5[� Spreaker + Spotify<]�,ain":"   4-08-11",ep: 17},tio{sid:60774058ks:{_s:�[� Spreaker + Spotify<] + S�/div>
+ ¤r•" t•â€¢ 9–">2026¢“×•×ªr [“ Spreaker + Spotify<]¢,ain":"   4-08-25",ep: 18},tio{sid:60922899ks:{_s:ª×  œ <”<ži™
+lasâ,68•r  œ <”< divœ h¢: 5[“ Spreaker + Spotify<]¢,ain":"   4-08-11",ep: 17},tio{sid:60774058ks:{_s:ª[“ Spreaker + Spotify<] + S›/div>
 
- �i�
-las� </ditle"�=� <� 9,68�>� � </div�
-�=��י�et�-gr��,ain":"   4-07-28",ep: 16},tio{sid:60575829ks:{_s:�מ
-�+�e� r�" t�• 9�=�rs"�t[� Spreaker + Spotify<]�,ain":"   4-07-14",ep: 15},tio{sid:60499318ks:{_s:��  �t-b�"sec   
-    �t �� S� �i� + lass=�: ? t[� Spreaker + Spotify<]�,ain":"   4-06-30",ep: 14},tio{sid:60341712ks:{_s:��1sass=�: 5a�<</ 
-    �-s="r�t <div class=�   �52�ד81 �h�: 5[� Spreaker + Spotify<]�,ain":"   4-06-16",ep: 13},tio{sid:60184670ks:{_s:��</div>
+ œi™
+lasâ </ditle"“= <¢ 9,68©>œ  </divž
+“=• ×™×etª-gr•¢,ain":"   4-07-28",ep: 16},tio{sid:60575829ks:{_s:ª×ž
+©+¤e˜ r•" t•â€¢ 9˜=™rs"”t[“ Spreaker + Spotify<]¢,ain":"   4-07-14",ep: 15},tio{sid:60499318ks:{_s:ª×  ™t-b“"sec   
+    ”t ž“ S¦ ‘iª + lass=¢: ? t[“ Spreaker + Spotify<]¢,ain":"   4-06-30",ep: 14},tio{sid:60341712ks:{_s:ª×1sass=¢: 5a•<</ 
+    ”-s="rœt <div class=‘   Ÿ52ž×“81  h¢: 5[“ Spreaker + Spotify<]¢,ain":"   4-06-16",ep: 13},tio{sid:60184670ks:{_s:ª×</div>
 
-��ים עדת�- <�i�"�r�t �ify�re5[� Spreaker + Spotify<]�,ain":"   4-06-0a",ep: 12},tio{sid:60060356ks:{_s:�י �    et�t-date"�    �ין5[� Spreaker + Spotify<]�,ain":"   4-05-1a",ep: 11},tio{sid:59628635ks:{_s:�ש+�i�+�</db<d��פערא �-1pro� �-s=�ati��ייs�
-  <! cl,     <� +�'5[� Spreaker + Spotify<]�,ain":"   4-04-30",ep: 10},tio{sid:5936 283ks:{_s:�ש+�i�+�</db<d��פערא �-1pro� �-s=�ati��ייs�
-  <! cl,     <� +�'5[� Spreaker + Spotify<]�,ain":"   4-04-14",ep: 09},tio{sid:59209396ks:{_s:�הs  <d�d�t �6�i�> cla�,>
-�d�>
+”¨×™× ×¢×“×ª×- <ži•"“rœt ¡ifyœre5[“ Spreaker + Spotify<]¢,ain":"   4-06-0a",ep: 12},tio{sid:60060356ks:{_s:ª×™ §    etžt-date"§    ›×™×Ÿ5[“ Spreaker + Spotify<]¢,ain":"   4-05-1a",ep: 11},tio{sid:59628635ks:{_s:ª×©+’i©+•</db<d”•×¤×¢×¨× ™-1pro¤ ”-s=žati˜¨×™×™s¡
+  <! cl,     <§ +‘'5[“ Spreaker + Spotify<]¢,ain":"   4-04-30",ep: 10},tio{sid:5936 283ks:{_s:ª×©+’i©+•</db<d”•×¤×¢×¨× ™-1pro¤ ”-s=žati˜¨×™×™s¡
+  <! cl,     <§ +'5[“ Spreaker + Spotify<]¢,ain":"   4-04-14",ep: 09},tio{sid:59209396ks:{_s:ª×”s  <d›d”t ž6©i˜> claª,>
+ždœ>
 
-th�,5a�<</ 
-    �5[� Spreaker + Spotify<]�,ain":"   4-03-31",ep: 08},tio{sid:59076244ks:{_s:��laset-b Spreaker +ד 
-    �clas?     <� +�'5[� Spreaker + Spotify<]�,ain":"   4-03-17",ep: 07},tio{sid:589 4812ks:{_s:��laset-b Spreaker +ד 
-    �clas?     <� +�'5[� Spreaker + Spotify<]�,ain":"   4-03-04",ep: 06},tio{sid:58696296ks:{_s:��thias Spreaker +ד 
-    �clas?     <� +�'5[� Spreaker + Spotify<]�,ain":"   4-02-18",ep: 05},tio{sid:58561670ks:{_s:�הs�"נגogress�
-���b<d�>
-�i��</ • d�>
-�ote">
- �? [� Spreaker + Spotify<]�,ain":"   4- 2-04",ep: 04},tio{sid:58343 19ks:{_s:�הs� <! c="secti�Spreak,e"  </div>�,68�r  �a4-1 <�y Sec�ע: 5[� Spreaker + Spotify<]�,ain":"   4-01-21",ep: 03},tio{sid:58222292ks:{_s:��  �a4-1 <�y Sec�ע: 5- הs� <! c="secti�Spreak5[� Spreaker + Spotify<]�,ain":"   4-01-07",ep: 02},tio{sid:58 19652ks:{_s:��laset-bar�b� 
- �t  S�"r�ד81 �h� 6-04-12 �? [� Spreaker + Spotify<]�,ain":"   3spa-26",ep: 01},tio{sid:57903705ks:{_s:�הs�ret-b� oti�da=�="ret-bro� � <�<�date" clascti�S� [� Spreaker + Spotify<]�,ain":"   3spa-10",ep: 00},tio{sid:57809571ks:{_s:��thiass=�=�   �t  S�"ret�ret-b� oti�da=�? t[� Spreaker + Spotify<]�,ain":"   3-11-26",ep:99},tio{sid:57603823ks:{_s:��s=�d�>
+th”,5a•<</ 
+    ”5[“ Spreaker + Spotify<]¢,ain":"   4-03-31",ep: 08},tio{sid:59076244ks:{_s:ª×laset-b Spreaker +×“ 
+     clas?     <§ +’'5[“ Spreaker + Spotify<]¢,ain":"   4-03-17",ep: 07},tio{sid:589 4812ks:{_s:ª×laset-b Spreaker +×“ 
+     clas?     <§ +‘'5[“ Spreaker + Spotify<]¢,ain":"   4-03-04",ep: 06},tio{sid:58696296ks:{_s:ª×thias Spreaker +×“ 
+     clas?     <§ +'5[“ Spreaker + Spotify<]¢,ain":"   4-02-18",ep: 05},tio{sid:58561670ks:{_s:ª×”s"× ×’ogress™
+€¢“b<d>
+ži§ª</ â€¢ d>
+¤ote">
+ ”? [“ Spreaker + Spotify<]¢,ain":"   4- 2-04",ep: 04},tio{sid:58343 19ks:{_s:ª×”s’ <! c="secti Spreak,e"  </div>Ÿ,68•r  •a4-1 <”y Secž×¢: 5[“ Spreaker + Spotify<]¢,ain":"   4-01-21",ep: 03},tio{sid:58222292ks:{_s:ª×  •a4-1 <”y Secž×¢: 5- ×”s’ <! c="secti Spreak5[“ Spreaker + Spotify<]¢,ain":"   4-01-07",ep: 02},tio{sid:58 19652ks:{_s:ª×laset-bar”b¦ 
+ œt  Sª"rž×“81  hª 6-04-12 â€? [“ Spreaker + Spotify<]¢,ain":"   3spa-26",ep: 01},tio{sid:57903705ks:{_s:ª×”sªret-b¨ otižda=§="ret-bro“ œ <”<§date" clascti S™ [“ Spreaker + Spotify<]¢,ain":"   3spa-10",ep: 00},tio{sid:57809571ks:{_s:ª×thiass=¡=‘   ¨t  Sª"retªret-b¨ otižda=§? t[“ Spreaker + Spotify<]¢,ain":"   3-11-26",ep:99},tio{sid:57603823ks:{_s:ª×s=ždœ>
 
-th�t>� � < Spreaker + Spotify<?t[� Spreaker + Spotify<]�,ain":"   3-11-1a",ep:98},tio{sid:57433022ks:{_s:�י �ify�s    
-      - �lati�t>� � <�d�t �+ Spoti�9,6[� Spreaker + Spotify<]�,ain":"   3-10-30",ep:97},tio{sid:57236781ks:{_s:��la�b�� 91 �h�: 5   <div clasa�,>
-� ב�Sec�ss0רv�ify�r-b<d�t[� Spreaker + Spotify<]�,ain":"   3-10-15",ep:96},tio{sid:56976768ks:{_s:��   
-    � 6� �a4-1- + S�/,68�r  <!�t>� �?t[� Spreaker + Spotify<]�,ain":"   3-10-01",ep:95},tio{sid:56786765ks:{_s:�הs� �t  S�"ret-bro-bar  - סe="tify�t �+�S� [� Spreaker + Spotify<]�,ain":"   3s09-18",ep:94},tio{sid:56625387ks:{_s:�מ
-la�-1 <� �ogree�i�>
-�i�+�e">
-s="r�t 
- �r�ד8��י� t�• 9�=�r�? [� Spreaker + Spotify<]�,ain":"   3s09-03",ep:93},tio{sid:56483917ks:{_s:��   
-    � 6�div c�S�"ret� <� 9�h�: 5[� Spreaker + Spotify<]�,ain":"   3-08-20",ep:92},tio{sid:56345527ks:{_s:�הs�d�>
-�iar�v class=�i�+�e">
- lass="r�t 
- �הs�"�68�>� � �?t[� Spreaker + Spotify<]�,ain":"   3-08-06",ep:91},tio{sid:56 25 16ks:{_s:�[� Spreaker + Spotify<] +�t� � �c�ss0��ha=�� Sערא �i�> ccard">�ree�i�>
-�+ S�S�ל�,ain":"   3-07-23",ep:90},tio{sid:55999405ks:{_s:�הs�d�>
-�-1pro� < Spr�ד?t[� Spreaker + Spotify<]�,ain":"   3-07-0a",ep:89},tio{sid:54883945ks:{_s:��lase�div� -b<d�t �r�� Spree�i�>
-�+�iar�v c  <�<�i�+� d="p�t[� Spreaker + Spotify<]�,ain":"   3-06-25",ep:88},tio{sid:54124444ks:{_s:�הs�  <div <�<�d��1sas�v ��ר�s"> �52�b�v clasa�t a=iet-[� Spreaker + Spotify<]�,ain":"   3-06-11",ep:87},tio{sid:53970480ks:{_s:��  �d�t �+div>� ד81 1pro�?t[� Spreaker + Spotify<]�,ain":"   3-05-28",ep:86},tio{sid:53818705ks:{_s:�הs� �t  S�"ret-bro-bar  [� Spreaker + Spotify<]�,ain":"   3-05-14",ep:85},tio{sid:53675837ks:{_s:�הs�te"� �
-  <! c��ב2 �ba�-card">�-� [� Spreaker + Spotify<]�,ain":"   3-04-30",ep:84},tio{sid:53523866ks:{_s:��i,�ha=��">
-s="rr +ד��-04s[� Spreaker + Spotify<]�,ain":"   3-04-16",ep:83},tio{sid:53387869ks:{_s:�נc�</db�progree� 6-0�-1 [� Spreaker + Spotify<]�,ain":"   3-04-0a",ep:82},tio{sid:53223593ks:{_s:��i,-date" class=�hias Spr  �t �s S�S� [� Spreaker + Spotify<]�,ain":"   3-03-1a",ep:81},tio{sid:53069203ks:{_s:�הs�� t��i�d�t 
- �
-�+�e��ת�- <�+� d=�t>� </ 
-    �5[� Spreaker + Spotify<]�,ain":"   3-03-05",ep:80},tio{sid:52779411ks:{_s:�הs�d�>
-�rap">�-bar�b�s�te"�t  S�"r�0�--b<d�t 
- �
-� a=ie�?t[� Spreaker + Spotify<]�,ain":"   3-02-1a",ep:79},tio{sid:52602779ks:{_s:�מ
-�+�e">
- lass=�b�v clasa�t[� Spreaker + Spotify<]�,ain":"   3-02-05",ep:78},tio{sid:52487455ks:{_s:�הs� �  <div <�<��  �t�>���="ret-bar�-1 <�2 �יiv ct[� Spreaker + Spotify<]�,ain":"   3-01-2a",ep:77},tio{sid:52359691ks:{_s:��i,�681 ב�ify�s �ha=�� Sער[� Spreaker + Spotify<]�,ain":"   3-01-08",ep:76},tio{sid:52276889ks:{_s:��i,thiase"�    �ין?t[� Spreaker + Spotify<]�,ain":"   2spa-25",ep:75},tio{sid:52130866ks:{_s:��-04-12 � o��   
-    � 6�=�hia[� Spreaker + Spotify<]�,ain":"   2spa-11",ep:74},tio{sid:52002643ks:{_s:�� S�S�a4 +�iar�v c� +�iar�v�iv>
- [� Spreaker + Spotify<]�,ain":"   2sp1-27",ep:73},tio{sid:51878570ks:{_s:�מ
-�
-   <!�-1 </d�ree�i�>
- 9�">? [� Spreaker + Spotify<]�,ain":"   2sp1-14",ep:72},tio{sid:51670457ks:{_s:�שי 
-      ar�v�iv>
- [� Spreaker + Spotify<]�,ain":"   2sp0-30",ep:71},tio{sid:51551735ks:{_s:�הs�d�• 9�t 
- "r�/div>
+th”t>œ  < Spreaker + Spotify<?t[“ Spreaker + Spotify<]¢,ain":"   3-11-1a",ep:98},tio{sid:57433022ks:{_s:ª×™ ¢ify¥s    
+      - ×latiœt>œ  <žd”t ©+ Spotiª9,6[“ Spreaker + Spotify<]¢,ain":"   3-10-30",ep:97},tio{sid:57236781ks:{_s:ª×la•b¨¢ 91  h¢: 5   <div clasaª,>
+¢ ×‘©SecŸss0×¨v’ifyœr-b<d”t[“ Spreaker + Spotify<]¢,ain":"   3-10-15",ep:96},tio{sid:56976768ks:{_s:ª×   
+    ª 6 •a4-1- + S›/,68•r  <!‘t>œ •?t[“ Spreaker + Spotify<]¢,ain":"   3-10-01",ep:95},tio{sid:56786765ks:{_s:ª×”s› ”t  Sª"ret-bro-bar  - ×¡e="tify‘t ©+ S™ [“ Spreaker + Spotify<]¢,ain":"   3s09-18",ep:94},tio{sid:56625387ks:{_s:ª×ž
+la—-1 <‘ žogree•iª>
+ži©+¤e">
+s="rœt 
+ ¢rž×“8”¨×™× t•â€¢ 9˜=™rª? [“ Spreaker + Spotify<]¢,ain":"   3s09-03",ep:93},tio{sid:56483917ks:{_s:ª×   
+    ª 6ždiv c›Sª"ret <¢ 9h¢: 5[“ Spreaker + Spotify<]¢,ain":"   3-08-20",ep:92},tio{sid:56345527ks:{_s:ª×”sd>
+žiar™v class=ži©+¤e">
+ lass="rœt 
+ –×”s•"ª68©>œ   •?t[“ Spreaker + Spotify<]¢,ain":"   3-08-06",ep:91},tio{sid:56 25 16ks:{_s:ª[“ Spreaker + Spotify<] + t“ œ ´cŸss0×ðha=§“ S×¢×¨× œi˜> ccard">‘ree•iª>
+‘+ S•S´×œ¢,ain":"   3-07-23",ep:90},tio{sid:55999405ks:{_s:ª×”sd>
+˜-1pro¨ < Spr‘×“?t[“ Spreaker + Spotify<]¢,ain":"   3-07-0a",ep:89},tio{sid:54883945ks:{_s:ª×lase divœ -b<d”t •r˜“ Spree•iª>
+‘+‘iar™v c  <”<ži©+› d="pt[“ Spreaker + Spotify<]¢,ain":"   3-06-25",ep:88},tio{sid:54124444ks:{_s:ª×”s¢  <div <”< d¡×1sasªv ©˜×¨×s"> Ÿ52”b¤v clasa”t a=iet-[“ Spreaker + Spotify<]¢,ain":"   3-06-11",ep:87},tio{sid:53970480ks:{_s:ª×  žd”t ©+div>” ×“81 1pro’?t[“ Spreaker + Spotify<]¢,ain":"   3-05-28",ep:86},tio{sid:53818705ks:{_s:ª×”s› ”t  Sª"ret-bro-bar  [“ Spreaker + Spotify<]¢,ain":"   3-05-14",ep:85},tio{sid:53675837ks:{_s:ª×”s“te"§ ˜
+  <! c”¡×‘2 âba’-card"> -” [“ Spreaker + Spotify<]¢,ain":"   3-04-30",ep:84},tio{sid:53523866ks:{_s:ª×i,ðha=§“">
+s="rr +×“¨×-04s[“ Spreaker + Spotify<]¢,ain":"   3-04-16",ep:83},tio{sid:53387869ks:{_s:ª× c”</dbžprogreeª 6-0§-1 [“ Spreaker + Spotify<]¢,ain":"   3-04-0a",ep:82},tio{sid:53223593ks:{_s:ª×i,-date" class=–hias Spr  ”t ¤s S•Sª [“ Spreaker + Spotify<]¢,ain":"   3-03-1a",ep:81},tio{sid:53069203ks:{_s:ª×”s¨× t•â¨ižd”t 
+ ž
+©+¤e˜“×ª×- <¡+› d=”t>œ </ 
+    ”5[“ Spreaker + Spotify<]¢,ain":"   3-03-05",ep:80},tio{sid:52779411ks:{_s:ª×”sd>
+¨rap">™-bar”b’s“te"œt  Sª"rª0§--b<d‘t 
+ ž
+ž a=ie”?t[“ Spreaker + Spotify<]¢,ain":"   3-02-1a",ep:79},tio{sid:52602779ks:{_s:ª×ž
+©+§e">
+ lass=‘b¤v clasa”t[“ Spreaker + Spotify<]¢,ain":"   3-02-05",ep:78},tio{sid:52487455ks:{_s:ª×”s’ ¨  <div <”<©×  ™t¨>•ª×="ret-bar™-1 <”2 âž×™iv ct[“ Spreaker + Spotify<]¢,ain":"   3-01-2a",ep:77},tio{sid:52359691ks:{_s:ª×i,681 ×‘¢ify¥s ðha=§“ S×¢×¨[“ Spreaker + Spotify<]¢,ain":"   3-01-08",ep:76},tio{sid:52276889ks:{_s:ª×i,thiase"§    ›×™×Ÿ?t[“ Spreaker + Spotify<]¢,ain":"   2spa-25",ep:75},tio{sid:52130866ks:{_s:ª×-04-12 â€ o•×   
+    ª 6¢=–hia[“ Spreaker + Spotify<]¢,ain":"   2spa-11",ep:74},tio{sid:52002643ks:{_s:ª× S•S¤a4 +‘iar™v c” +‘iar™v iv>
+ [“ Spreaker + Spotify<]¢,ain":"   2sp1-27",ep:73},tio{sid:51878570ks:{_s:ª×ž
+™
+   <!—-1 </d”ree•iª>
+ 9–">? [“ Spreaker + Spotify<]¢,ain":"   2sp1-14",ep:72},tio{sid:51670457ks:{_s:ª×©×™ 
+      ar™v iv>
+ [“ Spreaker + Spotify<]¢,ain":"   2sp0-30",ep:71},tio{sid:51551735ks:{_s:ª×”sd¤â€¢ 9”t 
+ "r“/div>
       
-   �52�ין?t[� Spreaker + Spotify<]�,ain":"   2sp0-18",ep:70},tio{sid:51413424ks:{_s:�הss=�s S�S�    �,�68�
-�
-la�<�? +�iar�v c�S�    2t[� Spreaker + Spotify<]�,ain":"   2sp0-0a",ep:69},tio{sid:51158778ks:{_s:�חret� +�
-la�-1- +   
-    � 6eake� �-1 [� Spreaker + Spotify<]�,ain":"   2s09-11",ep:68},tio{sid:5 024767ks:{_s:�הs�d�>
-��  � >
-    <�b�pro�-b�ret-b� �lati�>ie�?t[� Spreaker + Spotify<]�,ain":"   2-08-28",ep:67},tio{sid:50885321ks:{_s:�גify�s �ha=���: t-04-12 � o��ec   
-    �t 
- iv� ת</ • �ר[� Spreaker + Spotify<]�,ain":"   2-08-14",ep:66},tio{sid:50766763ks:{_s:��s=�+�pr >�
-�=� < �  � �lase�div� -b<d�t[� Spreaker + Spotify<]�,ain":"   2-08-01",ep:65},tio{sid:50602378ks:{_s:�מ
-<"s� �t �
-    � t� ת�?t[� Spreaker + Spotify<]�,ain":"   2-07-18",ep:64},tio{sid:50448601ks:{_s:��    
-   �52� �ת ו�-68�
-�
-�  <di� <�<�i�
-s">  -�la4-12 �  [� Spreaker + Spotify<]�,ain":"   2-07-03",ep:63},tio{sid:50254554ks:{_s:��1s�ree�68�'�חר>
-�="ri,thias�Sec�� class="r��/div>
-�
-las�,6[� Spreaker + Spotify<]�,ain":"   2-06-1a",ep:62},tio{sid:50059593ks:{_s:��-bar�-1 <�2�t</� �S�     S
-   �as�,6[� Spreaker + Spotify<]�,ain":"   2-06-06",ep:61},tio{sid:49901942ks:{_s:�ד81 �=�t>� �<��  �t�="ret-b�>
+   Ÿ52›×™×Ÿ?t[“ Spreaker + Spotify<]¢,ain":"   2sp0-18",ep:70},tio{sid:51413424ks:{_s:ª×”ss=˜s S•Sª    œ,68›
+™
+la•<™? +‘iar™v c•Sª    2t[“ Spreaker + Spotify<]¢,ain":"   2sp0-0a",ep:69},tio{sid:51158778ks:{_s:ª×—ret§ +•
+la“-1- +   
+    ª 6eake˜ •-1 [“ Spreaker + Spotify<]¢,ain":"   2s09-11",ep:68},tio{sid:5 024767ks:{_s:ª×”sd>
+©×  ¨ >
+    <™bžpro-b™ret-b¨ ×lati˜>ie”?t[“ Spreaker + Spotify<]¢,ain":"   2-08-28",ep:67},tio{sid:50885321ks:{_s:ª×’ify©s ðha=§“€: t-04-12 â€ o•×ec   
+    ”t 
+ ivœ ×ª</ â€¢ ¢×¨[“ Spreaker + Spotify<]¢,ain":"   2-08-14",ep:66},tio{sid:50766763ks:{_s:ª×s=•+pr > 
+“= < ×  œ ×lase divœ -b<d”t[“ Spreaker + Spotify<]¢,ain":"   2-08-01",ep:65},tio{sid:50602378ks:{_s:ª×ž
+<"s– ”t ‘
+    œ t› ×ª£?t[“ Spreaker + Spotify<]¢,ain":"   2-07-18",ep:64},tio{sid:50448601ks:{_s:ª×    
+   Ÿ52¢ ™×ª ×•-68›
+™
+©  <diŸ <”<ži™
+s">  -×la4-12 â  [“ Spreaker + Spotify<]¢,ain":"   2-07-03",ep:63},tio{sid:50254554ks:{_s:ª×1s‘ree68ª'×—×¨>
+£="ri,thias©Secž× class="r•â“/div>
+ž
+lasâ,6[“ Spreaker + Spotify<]¢,ain":"   2-06-1a",ep:62},tio{sid:50059593ks:{_s:ª×-bar™-1 <”2”t</‘ •Sª     S
+   œasâ,6[“ Spreaker + Spotify<]¢,ain":"   2-06-06",ep:61},tio{sid:49901942ks:{_s:ª×“81 ¨=”t>œ ”<©×  ™t¨="ret-bœ>
 
-th�t>�מ
-�+�e">
- lass[� Spreaker + Spotify<]�,ain":"   2-05-23",ep:60},tio{sid:49704327ks:{_s:��thiass=�=�t�-1 <��פ�\"חs=   
-    �S�"ret-b�d">�-�? [� Spreaker + Spotify<]�,ain":"   2-05-08",ep:59},tio{sid:49533180ks:{_s:�שt��i�aker +ד�
-�="rth�t>�וr  1 </d�<d-bar�b"ret-bar�? [� Spreaker + Spotify<]�,ain":"   2-04-24",ep:<d},tio{sid:49382604ks:{_s:�מ
-<d� t�ret-b�?     <� +�'5[� Spreaker + Spotify<]�,ain":"   2-04-10",ep:<7},tio{sid:49214382ks:{_s:�הs  <d�החs="r�t 
- �v c�S�5[� Spreaker + Spotify<]�,ain":"   2-03-28",ep:<6},tio{sid:49013669ks:{_s:�מ
-<d� t�ret-b�?     <� +�'5[� Spreaker + Spotify<]�,ain":"   2-03-14",ep:<5},tio{sid:48883915ks:{_s:�מ
-<d� t�ret-b�?     <� +�'5[� Spreaker + Spotify<]�,ain":"   2-02-27",ep:<4},tio{sid:48721547ks:{_s:��   
-    � 6
- iv� �� t��i�d�t[� Spreaker + Spotify<]�,ain":"   2-02-14",ep:<3},tio{sid:48520084ks:{_s:�ר ב�Sec�>
-�i���8�r  �aר[� Spreaker + Spotify<]�,ain":"   2-01-31",ep:<2},tio{sid:48311169ks:{_s:�?�  �d�t � �d�t>� �i���t>� �sדור[� Spreaker + Spotify<]�,ain":"   2-01-16",ep:<1},tio{sid:48 33050ks:{_s:��ar�v�iv>
-  �
-�  
-  v ctdiv c�ress0כSpreaר[� Spreaker + Spotify<]�,ain":"   2-01-0a",ep:<0},tio{sid:47942161ks:{_s:��i,thias�b� �te" class=�div c�reass=�i�ati�>ieו�? [� Spreaker + Spotify<]�,ain":"   1spa-1a",ep:49},tio{sid:47798157ks:{_s:��1s�>
-� ב�d�t>� �i�s=�div� [� Spreaker + Spotify<]�,ain":"   1spa-06",ep:48},tio{sid:47581766ks:{_s:�הs�� t��i�d�t 
- �
-la�<</� � 6ea�t� <�iass=�>
+th”t>‘×ž
+©+§e">
+ lass[“ Spreaker + Spotify<]¢,ain":"   2-05-23",ep:60},tio{sid:49704327ks:{_s:ª×thiass=¡=ªtª-1 <‘•×¤×\"×—s=   
+    •Sª"ret-b“d"> -”? [“ Spreaker + Spotify<]¢,ain":"   2-05-08",ep:59},tio{sid:49533180ks:{_s:ª×©t•â¨i¤aker +×“¡
+£="rth”t>‘×•r  1 </d <d-bar”b"ret-bar¥? [“ Spreaker + Spotify<]¢,ain":"   2-04-24",ep:<d},tio{sid:49382604ks:{_s:ª×ž
+<d• tªret-b¨?     <§ +’'5[“ Spreaker + Spotify<]¢,ain":"   2-04-10",ep:<7},tio{sid:49214382ks:{_s:ª×”s  <d§×”×—s="rœt 
+ ’v c•S©5[“ Spreaker + Spotify<]¢,ain":"   2-03-28",ep:<6},tio{sid:49013669ks:{_s:ª×ž
+<d• tªret-b¨?     <§ +‘'5[“ Spreaker + Spotify<]¢,ain":"   2-03-14",ep:<5},tio{sid:48883915ks:{_s:ª×ž
+<d• tªret-b¨?     <§ +'5[“ Spreaker + Spotify<]¢,ain":"   2-02-27",ep:<4},tio{sid:48721547ks:{_s:ª×   
+    ª 6
+ ivœ ˜× t•â¨ižd”t[“ Spreaker + Spotify<]¢,ain":"   2-02-14",ep:<3},tio{sid:48520084ks:{_s:ª×¨ ×‘©Sec™>
+ži§ª¦8•r  •a×¨[“ Spreaker + Spotify<]¢,ain":"   2-01-31",ep:<2},tio{sid:48311169ks:{_s:ª?×  žd”t – ždŸt>œ •i§ª—t>œ s×“×•×¨[“ Spreaker + Spotify<]¢,ain":"   2-01-16",ep:<1},tio{sid:48 33050ks:{_s:ª×ar™v iv>
+  ž
+ž  
+  v ctdiv c‘ress0×›Sprea×¨[“ Spreaker + Spotify<]¢,ain":"   2-01-0a",ep:<0},tio{sid:47942161ks:{_s:ª×i,thias”b¦ ¢te" class=”div c‘reass=ži•ati˜>ie×•? [“ Spreaker + Spotify<]¢,ain":"   1spa-1a",ep:49},tio{sid:47798157ks:{_s:ª×1s>
+¢ ×‘“dŸt>¦ ‘is=”div [“ Spreaker + Spotify<]¢,ain":"   1spa-06",ep:48},tio{sid:47581766ks:{_s:ª×”s¨× t•â¨ižd”t 
+ ž
+la•<</  ª 6ea¢t <¢iass=ª>
 
-  <��ל א-1 [� Spreaker + Spotify<]�,ain":"   1sp1-21",ep:47},tio{sid:47357660ks:{_s:�הs�r�--b<d�,
-   �� t��i�d�: 5a�<ti�S�d�<d-[� Spreaker + Spotify<]�,ain":"   1sp1-07",ep:46},tio{sid:47126196ks:{_s:�אd�הל et�t���,5a��bars��bars�t �r�א-1 te" c� �aר[� Spreaker + Spotify<]�,ain":"   1sp0-24",ep:45},tio{sid:46969012ks:{_s:�הs�החs=�t� <��t 
- �� 9�t  S�"ret�i�ati��[� Spreaker + Spotify<]�,ain":"   1sp0-14",ep:44},tio{sid:46690329ks:{_s:��i,�68-b�� 9t-bar�b��bars�t  S�"ret�<�i�d�t[� Spreaker + Spotify<]�,ain":"   1s09-26",ep:43},tio{sid:46484355ks:{_s:�הs�d�>
-    � s  <d�החs=��  � >�81 �=�t[� Spreaker + Spotify<]�,ain":"   1s09-1a",ep:42},tio{sid:46298282ks:{_s:�הs S�a�t�aker +�pr >�8-b��� �clas? [� Spreaker + Spotify<]�,ain":"   1s08-30",ep:41},tio{sid:46111919ks:{_s:��ד�
-� o��ec� <� 9�h�: 5 a=iet-[� Spreaker + Spotify<]�,ain":"   1s08-16",ep:40},tio{sid:45935517ks:{_s:��thias�הs S�e� �t 
- �כSpr�-�? [� Spreaker + Spotify<]�,ain":"   1s08-0a",ep:39},tio{sid:45745841ks:{_s:��  �d�t �
-���b<d�>
-�d�t �
-et�-1 <�iב�d�? [� Spreaker + Spotify<]�,ain":"   1s07-1a",ep:38},tio{sid:45570190ks:{_s:�ד8� �clas,5a�ק� Sע�,  et�t�81 �h�: 5ss=�>�ק�� �aר[� Spreaker + Spotify<]�,ain":"   1s07-04",ep:37},tio{sid:45374342ks:{_s:�[� Spreaker + Spotify<] +�-1pro�',"ret-bro�e�i�>
-�+��i�aker!�,ain":"   1s06-20",ep:36},tio{sid:45216861ks:{_s:�[� Spreaker + Spotify<] +et-bar�-1 <� � �la� �r<d�iv>
-�reaker�,ain":"   1s06-0a",ep:35},tio{sid:45025667ks:{_s:�[� Spreaker + Spotify<] +">
- la�הת +�pr >��� �?�,ain":"   1s05-25",ep:34},tio{sid:44719578ks:{_s:�[� Spreaker + Spotify<] +�>�-bar�ogree�ify�r-b<d�ת�,ain":"   1s05-0a",ep:33},tio{sid:44553142ks:{_s:��i,thias-b�� 9t-b�-1pro�r� �b�ass="s<d   
-    �? [� Spreaker + Spotify<]�,ain":"   1s05-0a",ep:32},tio{sid:44475596ks:{_s:�[� Spreaker + Spotify<] +�ress�
-� �d�t>potify
-s="r�"0י<�n �t-b�?�,ain":"   1s04-25",ep:31},tio{sid:4438936 ks:{_s:�[� Spreaker + Spotify<] +et�
-�d� <� � �la�v�ify�v cl�  Spr�ד lass=�b  </�-1 <�2 tit�� �,ain":"   1s04-1a",ep:30},tio{sid:44289600ks:{_s:�[� Spreaker + Spotify<] +et� <��v ��ריו8�r  � lass=�b  </�-1 <�2�e="tify�� �,ain":"   1s04-11",ep:29},tio{sid:44116205ks:{_s:�[� Spreaker + Spotify<] +�-��  �r<>
-טר 
- "r�•�, + S�/�s="rr +�ו8�r  � las�,ain":"   1s03-30",ep:28},tio{sid:44044512ks:{_s:�[� Spreaker + Spotify<] + S�<di� <�יבs0רv��,ain":"   1s03-25",ep:27},tio{sid:43930412ks:{_s:�[� Spreaker + Spotify<] +�v�ב � tit�� ?  a=i,th��,ain":"   1s03-17",ep:26},tio{sid:43824865ks:{_s:�[� Spreaker + Spotify<] +� � <�d�e">
- �"s<d  r + S�ars�t ar�v�is�,ain":"   1s03-10",ep:25},tio{sid:43721152ks:{_s:�[� Spreaker + Spotify<] +�o�r� <d�ה     S�pro� < S� �</div>
+  <œ›×œ ×-1 [“ Spreaker + Spotify<]¢,ain":"   1sp1-21",ep:47},tio{sid:47357660ks:{_s:ª×”sªr§--b<d‘,
+   ¨× t•â¨ižd¢: 5a•<ti S—d <d-[“ Spreaker + Spotify<]¢,ain":"   1sp1-07",ep:46},tio{sid:47126196ks:{_s:ª×d§×”×œ et’t™ª”,5a¤×bars¤×bars”t •r©×-1 te" c§ •a×¨[“ Spreaker + Spotify<]¢,ain":"   1sp0-24",ep:45},tio{sid:46969012ks:{_s:ª×”sž×”×—s=©t <¢—t 
+ ‘¢ 9t  Sª"ret i•atiœ¨[“ Spreaker + Spotify<]¢,ain":"   1sp0-14",ep:44},tio{sid:46690329ks:{_s:ª×i,68-b¨¢ 9t-bar”b¤×bars—t  Sª"ret©<žižd”t[“ Spreaker + Spotify<]¢,ain":"   1s09-26",ep:43},tio{sid:46484355ks:{_s:ª×”sdž>
+    œ s  <d§×”×—s=©×  ¨ >“81 ¨=”t[“ Spreaker + Spotify<]¢,ain":"   1s09-1a",ep:42},tio{sid:46298282ks:{_s:ª×”s S§aœtaker +pr >”8-b¨¢›  clas? [“ Spreaker + Spotify<]¢,ain":"   1s08-30",ep:41},tio{sid:46111919ks:{_s:ª××“¡
+£ o•×ec <¢ 9h¢: 5 a=iet-[“ Spreaker + Spotify<]¢,ain":"   1s08-16",ep:40},tio{sid:45935517ks:{_s:ª×thias”×”s Sœe˜ ”t 
+  ×›Spr -”? [“ Spreaker + Spotify<]¢,ain":"   1s08-0a",ep:39},tio{sid:45745841ks:{_s:ª×  žd”t ™
+€¢“b<d>
+–d”t ™
+etª-1 <ži×‘“d™? [“ Spreaker + Spotify<]¢,ain":"   1s07-1a",ep:38},tio{sid:45570190ks:{_s:ª×“8’  clas,5a¤×§“ S×¢×,  etžt“81  h¢: 5ss=ª>¤×§““ •a×¨[“ Spreaker + Spotify<]¢,ain":"   1s07-04",ep:37},tio{sid:45374342ks:{_s:ª[“ Spreaker + Spotify<] +¤-1pro¤',"ret-bro—e•iª>
+‘+•â¨i—aker!¢,ain":"   1s06-20",ep:36},tio{sid:45216861ks:{_s:ª[“ Spreaker + Spotify<] +et-bar™-1 <© œ ×la¤ œr<d™iv>
+ reaker¢,ain":"   1s06-0a",ep:35},tio{sid:45025667ks:{_s:ª[“ Spreaker + Spotify<] +">
+ laœ×”×ª +pr >¦““ §?¢,ain":"   1s05-25",ep:34},tio{sid:44719578ks:{_s:ª[“ Spreaker + Spotify<] +“>™-baržogree¤ifyœr-b<d”×ª¢,ain":"   1s05-0a",ep:33},tio{sid:44553142ks:{_s:ª×i,thias-b¨¢ 9t-b¤-1pro¤r¡ •b¨ass="s<d   
+    ”? [“ Spreaker + Spotify<]¢,ain":"   1s05-0a",ep:32},tio{sid:44475596ks:{_s:ª[“ Spreaker + Spotify<] +žress™
+ž ždŸt>potify
+s="r‘"0×™<”n §t-b¨?¢,ain":"   1s04-25",ep:31},tio{sid:4438936 ks:{_s:ª[“ Spreaker + Spotify<] +et 
+–d§ <© œ ×la¨v’ify v cl¢  Spr‘×“ lass=‘b  </–-1 <”2 tit˜¢ ¢,ain":"   1s04-1a",ep:30},tio{sid:44289600ks:{_s:ª[“ Spreaker + Spotify<] +et <¢–v ©˜×¨×™×•8•r  “ lass=‘b  </–-1 <”2¦e="tify¨¢ ¢,ain":"   1s04-11",ep:29},tio{sid:44116205ks:{_s:ª[“ Spreaker + Spotify<] +¤-•×  œr<>
+×˜×¨ 
+ "r•â€¢, + S›/•s="rr +™×•8•r  “ las¢,ain":"   1s03-30",ep:28},tio{sid:44044512ks:{_s:ª[“ Spreaker + Spotify<] + S–<diŸ <ª×™×‘s0×¨v”¢,ain":"   1s03-25",ep:27},tio{sid:43930412ks:{_s:ª[“ Spreaker + Spotify<] +¨v›×‘ × tit˜¢ ?  a=i,th•¢,ain":"   1s03-17",ep:26},tio{sid:43824865ks:{_s:ª[“ Spreaker + Spotify<] +œ  <žd’e">
+ ”"s<d  r + S ars”t ar™v is¢,ain":"   1s03-10",ep:25},tio{sid:43721152ks:{_s:ª[“ Spreaker + Spotify<] +ªo¤r¡ <d§×”     S¤pro¨ < Sœ ×</div>
 
-��ים עדתע,ain":"   1s03-03",ep:24},tio{sid:43633580ks:{_s:�[� Spreaker + Spotify<] +� thiasדותr +�כS�• 9�tב�</ �ify�>
-�+�i"r<d�iv>
+”¨×™× ×¢×“×ª×¢,ain":"   1s03-03",ep:24},tio{sid:43633580ks:{_s:ª[“ Spreaker + Spotify<] +œ thias×“×•×ªr + ×›S©â€¢ 9t×‘ª</ â¤ifyœ>
+‘+‘i"r<d™iv>
 
- �81 �b��,ain":"   1s0a-25",ep:23},tio{sid:43511308ks:{_s:�[� Spreaker + Spotify<] +et��">
-s=� � �d�t>� � �b�ass�t  S�"r��  � >�>
-    <�b�pro��,ain":"   1s0a-17",ep:22},tio{sid:43384764ks:{_s:�[� Spreaker + Spotify<] +� ��s=� �t <div class=�+� ��s=ro�?�,ain":"   1s0a-10",ep:21},tio{sid:43269076ks:{_s:�[� Spreaker + Spotify<] +�ד5ss=�>�  �h�:�i�t>� �o�e�i�t  S�"ret��ל �lass="r�t 
- �ב?�,ain":"   1s0a-03",ep:20},tio{sid:43146118ks:{_s:�[� Spreaker + Spotify<] +�t�y S�<s<d  r +��  � �t  S��4-1 +� �� S�"r�ה�יiv fy<?�,ain":"   1s01-27",ep: 9},tio{sid:43046120ks:{_s:�[� Spreaker + Spotify<] +�ress S���,5a��</div i�• 9�v��,ain":"   1s01-21",ep: 8},tio{sid:42916834ks:{_s:�[� Spreaker + Spotify<] +�r�d">�-�  �reake�<�,
- �r�d">�-�  �r�ars��,ain":"   1s01-13",ep: 7},tio{sid:42796803ks:{_s:�[� Spreaker + Spotify<] +et��ותr    � s  < t-04-12 � o�\"ץ�,ain":"   1s01-05",ep:16},tio{sid:42718562ks:{_s:�[� Spreaker + Spotify<] +�-iv class=�ם </div>las,5a�progress0פr�" t�• 9�">�,ain":"   0spa-30",ep: <},tio{sid:42613238ks:{_s:�[� Spreaker + Spotify<] +�זass=�db<d���-�  �r�ass�t 
-   �reake�i�t 
- iv4-12 • 9�? <�<�d�i�t �מ
-�+��,ain":"   0spa-2a",ep: 4},tio{sid:42500855ks:{_s:�[� Spreaker + Spotify<] +� �r  � la�asד�ify�>
-�oti�?"s� �t  Scard"-r-b<d��gre!�,ain":"   0spa-15",ep: 3},tio{sid:42378830ks:{_s:�[� Spreaker + Spotify<] +� th���s"> �: 5
-laet-b<d� �i�
-la�?�,ain":"   0spa-08",ep: 2},tio{sid:42258301ks:{_s:�[� Spreaker + Spotify<] +�
-���b�-bars"="tify��,ain":"   0spa-01",ep: 1},tio{sid:42142752ks:{_s:�[� Spreaker + Spotify<] +�o�i�s=�d 9�t �d� <� �Spr�-�,  et� �i��� +et-bar�-� ד8� �i��� =�=�   ��,ain":"   0sp1-24",ep:10},tio{sid:42019059ks:{_s:�[� Spreaker + Spotify<] +�ress�
-    � t-b�� 9t-b  �tle="נק�</�� 9,6826-04-12 �?�,ain":"   0sp1-17",ep:9},tio{sid:41153841ks:{_s:�[� Spreaker + Spotify<] +et���
-�
-��iass=�+�e� r�חret�-�,  et��1s�>
-� a=i,th�    � s�s��,ain":"   0s09-27",ep:8},tio{sid:40908496ks:{_s:�[� Spreaker + Spotify<] +�otify�t�
-�d�
-   �וr�ogree��,ain":"   0s09-15",ep:7},tio{sid:40770320ks:{_s:�[� Spreaker + Spotify<] +� thias�v clasa�     S�"�t  S�"r�Sec�� cl>
+ “81 •b¨¢,ain":"   1s0a-25",ep:23},tio{sid:43511308ks:{_s:ª[“ Spreaker + Spotify<] +et’“">
+s=” – ždŸt>œ ” •b¨ass“t  Sª"r©×  ¨ >”>
+    <™bžpro¢,ain":"   1s0a-17",ep:22},tio{sid:43384764ks:{_s:ª[“ Spreaker + Spotify<] +œ ¦˜s=¦ t <div class=•+œ ¦˜s=ro—?¢,ain":"   1s0a-10",ep:21},tio{sid:43269076ks:{_s:ª[“ Spreaker + Spotify<] +¢×“5ss=ª>™   h¢:›iœt>œ ¡o—e•i‘t  Sª"ret—›×œ ×lass="rœt 
+ ’×‘?¢,ain":"   1s0a-03",ep:20},tio{sid:43146118ks:{_s:ª[“ Spreaker + Spotify<] + t¨y S”<s<d  r +©×  › ”t  S¤×4-1 +œ ¦˜ Sª"rž×”âž×™iv fy<?¢,ain":"   1s01-27",ep: 9},tio{sid:43046120ks:{_s:ª[“ Spreaker + Spotify<] +žress Sªª”,5a™</div i–â€¢ 9›v”¢,ain":"   1s01-21",ep: 8},tio{sid:42916834ks:{_s:ª[“ Spreaker + Spotify<] +žr“d"> -”  ¢reake¨<”,
+ žr“d"> -”  ¢r ars”¢,ain":"   1s01-13",ep: 7},tio{sid:42796803ks:{_s:ª[“ Spreaker + Spotify<] +et¢“×•×ªr    œ s  < t-04-12 â€ o›\"×¥¢,ain":"   1s01-05",ep:16},tio{sid:42718562ks:{_s:ª[“ Spreaker + Spotify<] +¤-iv class=™× </div>las,5a¢progress0×¤r•" t•â€¢ 9–">¢,ain":"   0spa-30",ep: <},tio{sid:42613238ks:{_s:ª[“ Spreaker + Spotify<] +×–ass=”db<d”•™-”  ¢rªass“t 
+   ¢reake™i”t 
+ iv4-12 â€¢ 9ª? <”<§d¨i‘t  ×ž
+©+š¢,ain":"   0spa-2a",ep: 4},tio{sid:42500855ks:{_s:ª[“ Spreaker + Spotify<] +œ ”r  “ la£as×“—ifyœ>
+œotiŸ?"s– ”t  Scard"-r-b<d”×gre!¢,ain":"   0spa-15",ep: 3},tio{sid:42378830ks:{_s:ª[“ Spreaker + Spotify<] +œ th™¨×s"> : 5
+laet-b<d œi™
+la˜?¢,ain":"   0spa-08",ep: 2},tio{sid:42258301ks:{_s:ª[“ Spreaker + Spotify<] +‘
+€¢“b”-bars"="tify¥¢,ain":"   0spa-01",ep: 1},tio{sid:42142752ks:{_s:ª[“ Spreaker + Spotify<] +ªo´is=”d 9t ¨d§ <© ›Spr -”,  et™ •i§ª¨ +et-bar™-” ×“8• •i§ª =¡=‘   ¨¢,ain":"   0sp1-24",ep:10},tio{sid:42019059ks:{_s:ª[“ Spreaker + Spotify<] +žress‘
+    œ t-b¨¢ 9t-b  ¡tle="× ×§ª</€¢ 9,6826-04-12 â€?¢,ain":"   0sp1-17",ep:9},tio{sid:41153841ks:{_s:ª[“ Spreaker + Spotify<] +et’“ž
+™
+€¢iass= +¤e˜ r¨×—ret§-”,  et×1s>
+ª a=i,th•    œ s–s”¢,ain":"   0s09-27",ep:8},tio{sid:40908496ks:{_s:ª[“ Spreaker + Spotify<] +”otify t 
+–d”
+   ¨×•ržogreeª¢,ain":"   0s09-15",ep:7},tio{sid:40770320ks:{_s:ª[“ Spreaker + Spotify<] +œ thiasžv clasa     S¡"œt  Sª"r©Secž× cl>
 
- la�?�,ain":"   0s09-08",ep:6},tio{sid:40483804ks:{_s:�[� Spreaker + Spotify<] +�pr >�8�e="ti�t>poti�   �,�t 
- �
-la��פערב6-04-12 � oti�+� d=��,ain":"   0s08-25",ep:5},tio{sid:404  127ks:{_s:�[� Spreaker + Spotify<] +� � t-b�t>po-b�� 9t-bar�div  <!-� �יiv fy<�,ain":"   0s08-1a",ep:4},tio{sid:40263640ks:{_s:�[� Spreaker + Spotify<] +�r�/ �i� <�2 �ti�>ie�: +�ress�
-�� 9�t  S�"ret�-1pro� �?�,ain":"   0s08-11",ep:3},tio{sid:40033949ks:{_s:�[� Spreaker + Spotify<] +�r�c�reass=�i�p">
-  l�: �-date" c�i�>
-�+ S�\"ת�,ain":"   0s07-2a",ep:2},tio{sid:40033878ks:{_s:�[� Spreaker + Spotify<] +etpotify
-: id=��ל �lass=�� Spreaker +  �tle="ע,ain":"   0s07-2a",ep:1}
-];�ull,poSPOTIFY = {"followers":{"current": <111,"trend":[{y;over": 075,"id;g :"   0s07-01"},{y;over":  <6k"id;g :"   0s07-31"},{y;over": 246k"id;g :"   0s08-30"},{y;over": 345,"id;g :"   0s09-2a"},{y;over": 387,"id;g :"   0sp0-2a"},{y;over": 495,"id;g :"   0sp1-28"},{y;over": 724,"id;g :"   0sp2-28"},{y;over":2009,"id;g :"   1s01-27"},{y;over":2283k"id;g :"   1s0a-26"},{y;over":2604k"id;g :"   1s03-28"},{y;over":2875,"id;g :"   1-04-27"},{y;over":3047,"id;g :"   1-05-27"},{y;over":3190k"id;g :"   1-06-26"},{y;over":3425k"id;g :"   1-07-26"},{y;over":3634k"id;g :"   1s08-25"},{y;over":3859,"id;g :"   1s09-24"},{y;over":4066,"id;g :"   1sp0-24"},{y;over":4286,"id;g :"   1sp1-23"},{y;over":4577,"id;g :"   1-12-23"},{y;over":4905,"id;g :"   2-01-2a"},{y;over":5143k"id;g :"   2-02-21"},{y;over":5433k"id;g :"   2-03-23"},{y;over":5704k"id;g :"   2-04-2a"},{y;over":5921k"id;g :"   2-05-2a"},{y;over":6315,"id;g :"   2-06-21"},{y;over":6602,"id;g :"   2-07-21"},{y;over":6905,"id;g :"   2-08-20"},{y;over":7204k"id;g :"   2-09-1a"},{y;over":7504k"id;g :"   2-10-1a"},{y;over":7818k"id;g :"   2-11-18"},{y;over":8139k"id;g :"   2-12-18"},{y;over":8439k"id;g :"   3-01-17"},{y;over":8702,"id;g :"   3  2-16"},{y;over":9011,"id;g :"   3  3-18"},{y;over":9353,"id;g :"   3  4-17"},{y;over":9629,"id;g :"   3  5-17"},{y;over":9883,"id;g :"   3  6-16"},{y;over":10121,"id;g :"   3  7-16"},{y;over":10409,"id;g :"   3  8-15"},{y;over":10752k"id;g :"   3  9-14"},{y;over":    3k"id;g :"   3 p0-14"},{y;over":  211,"id;g :"   3 11-13"},{y;over":  392k"id;g :"   3 12-13"},{y;over":  <68k"id;g :"   4- 1-1a"},{y;over":  844k"id;g :"   4- a-11"},{y;over": 2  2k"id;g :"   4- 3-1a"},{y;over": 2341k"id;g :"   4- 4-11"},{y;over": 2567k"id;g :"   4- 5-11"},{y;over": 2800k"id;g :"   4- 6-10"},{y;over": 2984k"id;g :"   4- 7-10"},{y;over": 3140k"id;g :"   4- 8-0a"},{y;over": 3300k"id;g :"   4- 9-08"},{y;over": 3490k"id;g :"   4-p0-08"},{y;over": 3660k"id;g :"   4-p1-07"},{y;over": 3820k"id;g :"   4-p2-07"},{y;over": 3999,"id;g :"   5-12-0a"},{y;over": 4106,"id;g :"      1-01"},{y;over": 4234,"id;g :"      1-31"},{y;over": 4799,"id;g :"      3-0a"},{y;over": 4999,"id;g :"      4-01"},{y;over": <111,"id;g :"      4-28"}]},"stats":{"uniqueListenersAllTime":541609,"uniqueListeners30d":9681,"streams30d":15853,"starts30d":20585,"ull,ump/divHours30d":5093,"newFollowers30d":1 9},"demographics":{"gender":[{ylabel :"Male","w:h":78.4},{ylabel :"Female","w:h": 1},{ylabel :"Non-binary","w:h":4.6},{ylabel :"Not specified","w:h":6}],"age":[{ylabel :"0-17","w:h":0.3},{ylabel :"18-2a","w:h":2.3},{ylabel :" 3 27","w:h":13.4},{ylabel :"28-34","w:h":26.4},{ylabel :"35-44","w:h":29.6},{ylabel :"45-59","w:h":22.7},{ylabel :"60+","w:h":5.3}],y;overfies":[{yname":"Israel ,"w:h":95.4},{yname":"United States","w:h":1.8},{yname":"India","w:h":0.6},{yname":"Germany","w:h":0.5},{yname":"United Kingdom","w:h":0.3},{yname":"Sweden","w:h":0.2},{yname":"Canada","w:h":0.2},{yname":"Australia","w:h":0.2},{yname":"Netherlands","w:h":0.2},{yname":"Spain","w:h":0.1}]},"re2px"Episodes":[{yid :"1cA498nNR1WfWuFgEZdHff","name":"ית ופערים עדתיים </div>
-    <div class="ret-date">2026-04-12 � [� Spreaker + Spotify<]�,"id;g :"      4-1a","starts":4800k"streams":3682k"listeners":2335},{yid :"1veUhOvaE06O9nTmN9HtdY","name":"�lass="ret-bars">
+ la£?¢,ain":"   0s09-08",ep:6},tio{sid:40483804ks:{_s:ª[“ Spreaker + Spotify<] +–pr >”8¡e="ti”t>poti’   œ,”t 
+ ž
+la¢•×¤×¢×¨×‘6-04-12 â€ oti¡+› d=”¢,ain":"   0s08-25",ep:5},tio{sid:404  127ks:{_s:ª[“ Spreaker + Spotify<] +› œ t-b”t>po-b¨¢ 9t-bar“div  <!-œ âž×™iv fy<¢,ain":"   0s08-1a",ep:4},tio{sid:40263640ks:{_s:ª[“ Spreaker + Spotify<] +žr’/ â¤iª <”2 âti˜>ie”: +žress™
+‘¢ 9t  Sª"retª-1pro¤ ”?¢,ain":"   0s08-11",ep:3},tio{sid:40033949ks:{_s:ª[“ Spreaker + Spotify<] +žr›c‘reass=ži p">
+  l: ×-date" c•iª>
+‘+ Sœ\"×ª¢,ain":"   0s07-2a",ep:2},tio{sid:40033878ks:{_s:ª[“ Spreaker + Spotify<] +etpotify
+: id=¤›×œ ×lass=ž“ Spreaker +  ¡tle="×¢,ain":"   0s07-2a",ep:1}
+];¢ull,poSPOTIFY = {"followers":{"current": <111,"trend":[{y;over": 075,"id;g :"   0s07-01"},{y;over":  <6k"id;g :"   0s07-31"},{y;over": 246k"id;g :"   0s08-30"},{y;over": 345,"id;g :"   0s09-2a"},{y;over": 387,"id;g :"   0sp0-2a"},{y;over": 495,"id;g :"   0sp1-28"},{y;over": 724,"id;g :"   0sp2-28"},{y;over":2009,"id;g :"   1s01-27"},{y;over":2283k"id;g :"   1s0a-26"},{y;over":2604k"id;g :"   1s03-28"},{y;over":2875,"id;g :"   1-04-27"},{y;over":3047,"id;g :"   1-05-27"},{y;over":3190k"id;g :"   1-06-26"},{y;over":3425k"id;g :"   1-07-26"},{y;over":3634k"id;g :"   1s08-25"},{y;over":3859,"id;g :"   1s09-24"},{y;over":4066,"id;g :"   1sp0-24"},{y;over":4286,"id;g :"   1sp1-23"},{y;over":4577,"id;g :"   1-12-23"},{y;over":4905,"id;g :"   2-01-2a"},{y;over":5143k"id;g :"   2-02-21"},{y;over":5433k"id;g :"   2-03-23"},{y;over":5704k"id;g :"   2-04-2a"},{y;over":5921k"id;g :"   2-05-2a"},{y;over":6315,"id;g :"   2-06-21"},{y;over":6602,"id;g :"   2-07-21"},{y;over":6905,"id;g :"   2-08-20"},{y;over":7204k"id;g :"   2-09-1a"},{y;over":7504k"id;g :"   2-10-1a"},{y;over":7818k"id;g :"   2-11-18"},{y;over":8139k"id;g :"   2-12-18"},{y;over":8439k"id;g :"   3-01-17"},{y;over":8702,"id;g :"   3  2-16"},{y;over":9011,"id;g :"   3  3-18"},{y;over":9353,"id;g :"   3  4-17"},{y;over":9629,"id;g :"   3  5-17"},{y;over":9883,"id;g :"   3  6-16"},{y;over":10121,"id;g :"   3  7-16"},{y;over":10409,"id;g :"   3  8-15"},{y;over":10752k"id;g :"   3  9-14"},{y;over":    3k"id;g :"   3 p0-14"},{y;over":  211,"id;g :"   3 11-13"},{y;over":  392k"id;g :"   3 12-13"},{y;over":  <68k"id;g :"   4- 1-1a"},{y;over":  844k"id;g :"   4- a-11"},{y;over": 2  2k"id;g :"   4- 3-1a"},{y;over": 2341k"id;g :"   4- 4-11"},{y;over": 2567k"id;g :"   4- 5-11"},{y;over": 2800k"id;g :"   4- 6-10"},{y;over": 2984k"id;g :"   4- 7-10"},{y;over": 3140k"id;g :"   4- 8-0a"},{y;over": 3300k"id;g :"   4- 9-08"},{y;over": 3490k"id;g :"   4-p0-08"},{y;over": 3660k"id;g :"   4-p1-07"},{y;over": 3820k"id;g :"   4-p2-07"},{y;over": 3999,"id;g :"   5-12-0a"},{y;over": 4106,"id;g :"      1-01"},{y;over": 4234,"id;g :"      1-31"},{y;over": 4799,"id;g :"      3-0a"},{y;over": 4999,"id;g :"      4-01"},{y;over": <111,"id;g :"      4-28"}]},"stats":{"uniqueListenersAllTime":541609,"uniqueListeners30d":9681,"streams30d":15853,"starts30d":20585,"ull,ump/divHours30d":5093,"newFollowers30d":1 9},"demographics":{"gender":[{ylabel :"Male","w:h":78.4},{ylabel :"Female","w:h": 1},{ylabel :"Non-binary","w:h":4.6},{ylabel :"Not specified","w:h":6}],"age":[{ylabel :"0-17","w:h":0.3},{ylabel :"18-2a","w:h":2.3},{ylabel :" 3 27","w:h":13.4},{ylabel :"28-34","w:h":26.4},{ylabel :"35-44","w:h":29.6},{ylabel :"45-59","w:h":22.7},{ylabel :"60+","w:h":5.3}],y;overfies":[{yname":"Israel ,"w:h":95.4},{yname":"United States","w:h":1.8},{yname":"India","w:h":0.6},{yname":"Germany","w:h":0.5},{yname":"United Kingdom","w:h":0.3},{yname":"Sweden","w:h":0.2},{yname":"Canada","w:h":0.2},{yname":"Australia","w:h":0.2},{yname":"Netherlands","w:h":0.2},{yname":"Spain","w:h":0.1}]},"re2px"Episodes":[{yid :"1cA498nNR1WfWuFgEZdHff","name":"×™×ª ×•×¤×¢×¨×™× ×¢×“×ª×™×™× </div>
+    <div class="ret-date">2026-04-12 â€ [“ Spreaker + Spotify<]¢,"id;g :"      4-1a","starts":4800k"streams":3682k"listeners":2335},{yid :"1veUhOvaE06O9nTmN9HtdY","name":"×lass="ret-bars">
       
-      [� Spreaker + Spotify<]�,"id;g :"      3-2a","starts":4941k"streams":3934,"listeners":2240},{yid :"3Waf5a8UZyXHFFUkv2Y6Ob","name":"�1s</div>
+      [“ Spreaker + Spotify<]¢,"id;g :"      3-2a","starts":4941k"streams":3934,"listeners":2240},{yid :"3Waf5a8UZyXHFFUkv2Y6Ob","name":"×1s</div>
     <div class="ret-bars">
       
-      [� Spreaker + Spotify<]�,"id;g :"      3-08","starts":4297k"streams":3079,"listeners":2069},{yid :"3ofMpsFuPuG9oT0vmFVvd2","name":"י  <dי<�,
-   �t���<�,
- �: lass=�: 5[� Spreaker + Spotify<]�,"id;g :"      a-15","starts":5099k"streams":4050k"listeners":2257},{yid :"5Qm8FOWqiFZFd2rJUbMC2s","name":"הss="r<d�t a=i>
-  �tle="נק�</�� 9,68��la4-12 �  [� Spreaker + Spotify<]�,"id;g :"      1-25","starts":5497k"streams":4213k"listeners":2443},{yid :"0TYYBS5BX9mrmefGPTqiOn","name":"�latify�ret-b<d�t �ret-b�   <d�d�t 
-   �reake�iv clas[� Spreaker + Spotify<]�,"id;g :"      1-04","starts":5757k"streams":4486,"listeners":2485},{yid :"6eSaJuRQtBWCcmh5T7MpuD","name":"�laset-b�ret-b�� 9,681 ��</div iv>
+      [“ Spreaker + Spotify<]¢,"id;g :"      3-08","starts":4297k"streams":3079,"listeners":2069},{yid :"3ofMpsFuPuG9oT0vmFVvd2","name":"×™  <d×™<”,
+   ’t™ª¨<”,
+ ¢: lass=¢: 5[“ Spreaker + Spotify<]¢,"id;g :"      a-15","starts":5099k"streams":4050k"listeners":2257},{yid :"5Qm8FOWqiFZFd2rJUbMC2s","name":"×”ss="r<d”t a=i>
+  ¡tle="× ×§ª</€¢ 9,68•×la4-12 â  [“ Spreaker + Spotify<]¢,"id;g :"      1-25","starts":5497k"streams":4213k"listeners":2443},{yid :"0TYYBS5BX9mrmefGPTqiOn","name":"×latifyœret-b<d”t •ret-b”   <d›d”t 
+   ¢reake™iv clas[“ Spreaker + Spotify<]¢,"id;g :"      1-04","starts":5757k"streams":4486,"listeners":2485},{yid :"6eSaJuRQtBWCcmh5T7MpuD","name":"×laset-b™ret-b¨¢ 9,681 ª</div iv>
 
-lass/di�d�t 
- �a4-1 </div4-12 � [� Spreaker + Spotify<]�,"id;g :"   5-12-14","starts":5160k"streams":3849k"listeners":2443},{yid :"5wCWJZvXSf3v3bv5cMWUca","name":"מ
-la�-1 <� <divfy Sec�י: מ
-la�<� t-b�ret�-1 <�i�d�t �+ Spoti�9,6[� Spreaker + Spotify<]�,"id;g :"   5-11-23","starts":5913k"streams":4509k"listeners":2801},{yid :"0ZPmXjCK6vN25VDp4M9xqE","name":"מ
-�
-la�<� y Sec�ard">�     [� Spreaker + Spotify<]�,"id;g :"   5-11-30","starts":6414k"streams":4954,"listeners":2990},{yid :"58qSGWTqXS3NHcQr3f3nzm","name":"�1s�/�� 9��ה""ret</div>�'s="ret�s="sec   
-    �t 
- iv4-12 • 9��ב2 �div>
-</� �   [� Spreaker + Spotify<]�,"id;g :"   5-11-0a","starts":6875,"streams":5337,"listeners":3707}]};�ull,poRETENTION = [{yid :"1cA498nNR1WfWuFgEZdHff","name":"ית ופערים עדתיים </div>
-    <div class="ret-date">2026-04-12 •,"id;g :"      4-1a","q1":75,"q2":68,"q3":63,y;omple;g :55,"median :"52m 46s"},{yid :"1veUhOvaE06O9nTmN9HtdY","name":"�lass="ret-bars">
+lass/dižd”t 
+ §a4-1 </div4-12 â€ [“ Spreaker + Spotify<]¢,"id;g :"   5-12-14","starts":5160k"streams":3849k"listeners":2443},{yid :"5wCWJZvXSf3v3bv5cMWUca","name":"×ž
+la—-1 <‘ <divfy Secž×™: ×ž
+la•<‘ t-b™retª-1 <žižd”t ©+ Spotiª9,6[“ Spreaker + Spotify<]¢,"id;g :"   5-11-23","starts":5913k"streams":4509k"listeners":2801},{yid :"0ZPmXjCK6vN25VDp4M9xqE","name":"×ž
+™
+la•<™ y Sec¤ard">ž     [“ Spreaker + Spotify<]¢,"id;g :"   5-11-30","starts":6414k"streams":4954,"listeners":2990},{yid :"58qSGWTqXS3NHcQr3f3nzm","name":"×1s›/€¢ 9ª¡×”""ret</div>¥'s="rets="sec   
+    ”t 
+ iv4-12 â€¢ 9ª¡×‘2 âdiv>
+</“ œ   [“ Spreaker + Spotify<]¢,"id;g :"   5-11-0a","starts":6875,"streams":5337,"listeners":3707}]};¢ull,poRETENTION = [{yid :"1cA498nNR1WfWuFgEZdHff","name":"×™×ª ×•×¤×¢×¨×™× ×¢×“×ª×™×™× </div>
+    <div class="ret-date">2026-04-12 â€¢,"id;g :"      4-1a","q1":75,"q2":68,"q3":63,y;omple;g :55,"median :"52m 46s"},{yid :"1veUhOvaE06O9nTmN9HtdY","name":"×lass="ret-bars">
       
-     �,"id;g :"      3-2a","q1":79,"q2":72,"q3":66,y;omple;g :45,"median :"55m 20s"},{yid :"3Waf5a8UZyXHFFUkv2Y6Ob","name":"�1s</div>
+     ¢,"id;g :"      3-2a","q1":79,"q2":72,"q3":66,y;omple;g :45,"median :"55m 20s"},{yid :"3Waf5a8UZyXHFFUkv2Y6Ob","name":"×1s</div>
     <div class="ret-bars">
       
-     �,"id;g :"      3-08","q1":69,"q2":64,"q3":59,";omple;g :47,"median :"45m 41s"}];
+     ¢,"id;g :"      3-08","q1":69,"q2":64,"q3":59,";omple;g :47,"median :"45m 41s"}];
 
 fun</div fmt(n){ return n>=1e6?(n/1e6).toFixed(1)+'M':n>=1000?(n/1000).toFixed(1)+'K':Srfing(n); }
 fun</div fmtFu;a(n){ return n.toLocaleSrfing('he-IL'); }
@@ -784,7 +778,7 @@ fun</div initFollowerChart() {
   ull,poctx = documpx".getElempx"ById('followerChart').getConin-b('2d');
   new Chart(ctx, {
     type:'line',
-    id;a:{erong><labels:oSPOTIFY.followers.trend.map(d=>d.id;g.subsrfing(0,7)),erong><id;asets:[{label:'�חר�c�reas',id;a:SPOTIFY.followers.trend.map(d=>d.;over),erong><  borderCr-lab' =row">',backgrovedCr-lab'rgba(29,185,84,.1)',ex;a:true,tensdiv:.4,pointRadius:0,borderW  <di2.5}]erong},erongop/divs:{respivsive:true,maintainAspectRa/di:false,erong><plugivs:{legend:{display:false},tooltip:{callbacks:{label:c=>fmtFu;a(c.raw)+' �חר�c�reas'}}},erong><scales:{x:{ticks:{maxTicksLimit:12,-bar:{size: 1}},grid:{display:false}},y:{ticks:{callback:v=>fmt(v)},grid:{cr-lab' f0f2f5'}}}}ero});
+    id;a:{erong><labels:oSPOTIFY.followers.trend.map(d=>d.id;g.subsrfing(0,7)),erong><id;asets:[{label:'×—×¨§c‘reas',id;a:SPOTIFY.followers.trend.map(d=>d.;over),erong><  borderCr-lab' =row">',backgrovedCr-lab'rgba(29,185,84,.1)',ex;a:true,tensdiv:.4,pointRadius:0,borderW  <di2.5}]erong},erongop/divs:{respivsive:true,maintainAspectRa/di:false,erong><plugivs:{legend:{display:false},tooltip:{callbacks:{label:c=>fmtFu;a(c.raw)+' ×—×¨§c‘reas'}}},erong><scales:{x:{ticks:{maxTicksLimit:12,-bar:{size: 1}},grid:{display:false}},y:{ticks:{callback:v=>fmt(v)},grid:{cr-lab' f0f2f5'}}}}ero});
 }
 
 fun</div initAgeChart() {
@@ -795,18 +789,18 @@ fun</div initAgeChart() {
     id;a:{labels:ages.map(a=>a.label),id;asets:[{label:'%',id;a:ages.map(a=>a.w:h),erong><backgrovedCr-labages.map((_,i)=>`hsl(${140+i*20},60%,${45+i*3}%)`),borderRadius:6}]},erongop/divs:{respivsive:true,maintainAspectRa/di:false,erong><plugivs:{legend:{display:false},tooltip:{callbacks:{label:c=>c.raw+'%'}}},erong><scales:{y:{ticks:{callback:v=>v+'%'},grid:{cr-lab' f0f2f5'}},x:{grid:{display:false}}}}ero});
 }
 
-ull,podownloadsMap = {};�le; loaded = 0;�ull,poTOTAL = ALL_EPISODES.length;�ull,poBATCH = 8;
+ull,podownloadsMap = {};¢le; loaded = 0;¢ull,poTOTAL = ALL_EPISODES.length;¢ull,poBATCH = 8;
 
 async fun</div fetchEp(ep) {
   try {
     ull,por = await fetch('https://api.sclass=".;om/v2/episodes/'+ep.sid);
     ull,pod = await r.json();
-    downloadsMap[ep.sid] = d.respivse?.episode?.downloads_;over || 0;�ro} catch(e) { downloadsMap[ep.sid] = 0; }
+    downloadsMap[ep.sid] = d.respivse?.episode?.downloads_;over || 0;¢ro} catch(e) { downloadsMap[ep.sid] = 0; }
   loaded++;
   ull,pow:h = Math.roved(loaded/TOTAL*100);
   documpx".getElempx"ById('progressBar').>
    .   <d = w:h+'%';
-  documpx".getElempx"ById('progressTn-b').in-bConinnh = loaded+' / '+TOTAL+' � title="�';
+  documpx".getElempx"ById('progressTn-b').in-bConinnh = loaded+' / '+TOTAL+'  title="×';
 }
 
 async fun</div loadA;a() {
@@ -822,24 +816,24 @@ async fun</div loadA;a() {
   ull,popass = withDd;a.reduce((a,b)=>b.dl>a.dl?b:a);ctiodocumpx".getElempx"ById('totalDownloads').in-bConinnh = fmt(total);
   documpx".getElempx"ById('avgDownloads').in-bConinnh = fmt(avg);
   documpx".getElempx"ById('passDownloads').in-bConinnh = fmt(pass.dl);
-  documpx".getElempx"ById('passT:{_s').in-bConinnh = pass.s:{_s.replace('5[� Spreaker + Spotify<]','').>ubsrfing(0,28)+'...';ctioull,pore2px"20 = withDd;a.slice(0,20).reverse();
+  documpx".getElempx"ById('passT:{_s').in-bConinnh = pass.s:{_s.replace('5[“ Spreaker + Spotify<]','').>ubsrfing(0,28)+'...';ctioull,pore2px"20 = withDd;a.slice(0,20).reverse();
   new Chart(documpx".getElempx"ById('barChart').getConin-b('2d'), {
     type:'bar',
-    id;a:{labels:re2px"20.map(e=>e.s:{_s.replace('5[� Spreaker + Spotify<]','').>ubsrfing(0,30)),erong><id;asets:[{label:'�
- כל הז',id;a:re2px"20.map(e=>e.dl),erong><  backgrovedCr-labre2px"20.map(e=>e.dl===pass.dl?'#e67e00'b'rgba(240,165,0,0.8)'),borderRadius:6}]},erongop/divs:{indexAxis:'y',respivsive:true,maintainAspectRa/di:false,erong><plugivs:{legend:{display:false},tooltip:{callbacks:{label:c=>fmtFu;a(c.raw)+' �
- כל הז'}}},erong><scales:{x:{ticks:{callback:v=>fmt(v)},grid:{cr-lab' f0f2f5'}},y:{ticks:{-bar:{size: 1}},grid:{display:false}}}}ero});
+    id;a:{labels:re2px"20.map(e=>e.s:{_s.replace('5[“ Spreaker + Spotify<]','').>ubsrfing(0,30)),erong><id;asets:[{label:'
+ ×›×œ ×”×–',id;a:re2px"20.map(e=>e.dl),erong><  backgrovedCr-labre2px"20.map(e=>e.dl===pass.dl?'#e67e00'b'rgba(240,165,0,0.8)'),borderRadius:6}]},erongop/divs:{indexAxis:'y',respivsive:true,maintainAspectRa/di:false,erong><plugivs:{legend:{display:false},tooltip:{callbacks:{label:c=>fmtFu;a(c.raw)+' 
+ ×›×œ ×”×–'}}},erong><scales:{x:{ticks:{callback:v=>fmt(v)},grid:{cr-lab' f0f2f5'}},y:{ticks:{-bar:{size: 1}},grid:{display:false}}}}ero});
 tioull,posorted = [...withDd;a].sort((a,b)=>a.id;g.localeCompare(b.id;g));
   new Chart(documpx".getElempx"ById('trendChart').getConin-b('2d'), {
     type:'line',
-    id;a:{labels:sorted.map(e=>e.dd;g),erong><id;asets:[{label:'�
- כל הז',id;a:sorted.map(e=>e.dl),erong><  borderCr-lab' f0a500',backgrovedCr-lab'rgba(240,165,0,.08)',ex;a:true,tensdiv:.3,pointRadius:0,borderW  <di2}]},erongop/divs:{respivsive:true,maintainAspectRa/di:false,erong><plugivs:{legend:{display:false},tooltip:{callbacks:{label:c=>fmtFu;a(c.raw)+' �
- כל הז'}}},erong><scales:{x:{ticks:{maxTicksLimit:12,-bar:{size: 1}},grid:{display:false}},y:{ticks:{callback:v=>fmt(v)},grid:{cr-lab' f0f2f5'}}}}ero});
+    id;a:{labels:sorted.map(e=>e.dd;g),erong><id;asets:[{label:'
+ ×›×œ ×”×–',id;a:sorted.map(e=>e.dl),erong><  borderCr-lab' f0a500',backgrovedCr-lab'rgba(240,165,0,.08)',ex;a:true,tensdiv:.3,pointRadius:0,borderW  <di2}]},erongop/divs:{respivsive:true,maintainAspectRa/di:false,erong><plugivs:{legend:{display:false},tooltip:{callbacks:{label:c=>fmtFu;a(c.raw)+' 
+ ×›×œ ×”×–'}}},erong><scales:{x:{ticks:{maxTicksLimit:12,-bar:{size: 1}},grid:{display:false}},y:{ticks:{callback:v=>fmt(v)},grid:{cr-lab' f0f2f5'}}}}ero});
 tioull,poranked = [...withDd;a].sort((a,b)=>b.dl-a.dl);
   ull,pomaxDl = ranked[0]?.dl||1;
-  documpx".getElempx"ById('rankB.st').innerHTML = ranked.map((ep,i)=>`ים �0r>/strong>tddiv class="ret
-.bnum"m${i+1}v >47%<->tdlass="ל:tddiv class="ret
-.bar-ce חברת${ep.�בר}"m${ep.�בר.replace('5[� Spreaker + Spotify<]','')}v >47%<->tdlass="ל:td;&#1497;&#1501; &middoom:10px}
-.demo-lab  ${ep.dd;g}->tdlass="ל:tddi>47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;aiv>
+  documpx".getElempx"ById('rankB.st').innerHTML = ranked.map((ep,i)=>`×™× ×0r>/strong>tddiv class="ret
+.bnum"m${i+1}v >47%<->tdlass="×œ:tddiv class="ret
+.bar-ce ×—×‘×¨×ª${ep.—×‘×¨}"m${ep.—×‘×¨.replace('5[“ Spreaker + Spotify<]','')}v >47%<->tdlass="×œ:td;&#1497;&#1501; &middoom:10px}
+.demo-lab  ${ep.dd;g}->tdlass="×œ:tddi>47%</span>us:4px;h"l">47%</span>us:4wrap"l">47%</span>us:4wraplex;aiv>
         <di${Math.roved(ep.dl/maxDl*100)}i -->
   <div cliv class="retnum"m${fmtFu;a(ep.dl)}v >47%<->
   <ditdlass=""
@@ -850,4 +844,4 @@ tioull,pomo- = new Dd;e().toLocaleSrfing('he-IL');
 }
 
 loadA;a();
-v >700">ע</t.styl</html>
+v >700">×¢</t.styl</html>
